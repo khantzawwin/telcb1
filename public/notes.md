@@ -13035,7 +13035,7 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 ---
 
 **das Lager** (pl. die Lager) — *warehouse / stock*
-- *auf Lager haben* = to have in stock · *der Lagerist* = warehouse worker
+- *auf Lager haben* = to have in stock · *der Lagerist* = warehouse worker · *ab Lager* = (delivered) from stock, available now
 - ② camp: *das Ferienlager* = holiday camp
 
 > Die Ware ist leider nicht mehr auf Lager.
@@ -13173,7 +13173,7 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 
 **einhalten** — *to keep to / to comply with*
 - Perfekt: **hat eingehalten** (separable) · du hältst ein, er hält ein
-- *eine Regel / eine Frist / einen Termin / ein Versprechen einhalten*
+- *eine Regel / eine Frist / einen Termin / ein Versprechen einhalten* · *einen Liefertermin einhalten* = to meet a delivery date
 
 > Ich halte die Regeln ein.
 > *(I stick to the rules.)*
@@ -14535,7 +14535,7 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 
 **der Mangel** (pl. die Mängel) — *defect* / *lack*
 - ① defect, fault (*der Fehler*) – plural *die Mängel* → *Die Wohnung hat Mängel.*
-- ② lack, shortage (*zu wenig*) – no plural: *der Vitaminmangel, der Personalmangel*
+- ② lack, shortage (*zu wenig*) – no plural: *der Vitaminmangel, der Eisenmangel, der Personalmangel* → *Frauen haben oft Eisenmangel.*
 
 > Die Kaffeemaschine hat einen Mangel. Ich bringe sie zurück.
 > *(The coffee machine has a defect. I'm taking it back.)*
@@ -14855,5 +14855,961 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 
 > Die Bananen sind noch nicht reif.
 > *(The bananas aren't ripe yet.)*
+
+---
+
+
+## Klasse K39 — Geschäftskorrespondenz: Angebot, Auftrag & Rechnung (Business Letters: Quotes, Orders & Invoices)
+
+### Vocabulary
+
+---
+
+#### Nouns
+
+**das Angebot** (pl. die Angebote) — *offer / quote (quotation)*
+- *ein Angebot unterbreiten / machen* = to submit an offer · *ein Angebot einholen* = to obtain a quote
+- *ein Angebot annehmen / ablehnen* · ② special offer in a shop: *im Angebot* = on sale
+- *ein Angebot anfragen / anbieten* · ⚠️ you *stornieren* an order, not an offer
+
+> Wir haben von drei Firmen ein Angebot eingeholt.
+> *(We obtained quotes from three companies.)*
+
+---
+
+**der Auftrag** (pl. die Aufträge) — *order / contract (business)*
+- *einen Auftrag erteilen* = to place an order · *einen Auftrag annehmen / ablehnen*
+- *der folgende Auftrag* = the following order (in letters) · ② task, assignment: *im Auftrag von* = on behalf of
+- *einen Auftrag bestätigen / erhalten / zusenden / stornieren*
+
+> Wir erteilen Ihnen hiermit den folgenden Auftrag.
+> *(We hereby place the following order with you.)*
+
+---
+
+**die Bezahlung** (pl. die Bezahlungen) — *payment*
+- = *die Zahlung* · *die Bezahlung per Rechnung / mit Karte* · ② pay (wages): *eine gute Bezahlung*
+
+> Die Bezahlung erfolgt innerhalb von 14 Tagen nach Erhalt der Ware.
+> *(Payment is due within 14 days of receiving the goods.)*
+
+---
+
+**die Ware** (pl. die Waren) — *goods / merchandise*
+- *Waren bestellen / liefern / bezahlen* · *der Warenempfang* = goods receipt
+- *Waren erhalten / nachliefern / prüfen* · ⚠️ not *gewähren*
+
+> Die Ware ist leider beschädigt angekommen.
+> *(Unfortunately the goods arrived damaged.)*
+
+---
+
+**der Liefertermin** (pl. die Liefertermine) — *delivery date*
+- *einen Liefertermin vereinbaren* = to agree a delivery date · *einen Liefertermin einhalten* = to meet it
+
+> Leider konnten Sie den vereinbarten Liefertermin nicht einhalten.
+> *(Unfortunately you were unable to meet the agreed delivery date.)*
+
+---
+
+**die Lieferung** (pl. die Lieferungen) — *delivery*
+- Verb: *liefern* · *eine Lieferung entgegennehmen* = to accept a delivery · *die Lieferzeit* = delivery time
+- *eine Lieferung zusichern / versichern / stornieren*
+
+> Können Sie die Lieferung am Freitag entgegennehmen?
+> *(Can you accept the delivery on Friday?)*
+
+---
+
+**die Rechnung** (pl. die Rechnungen) — *invoice / bill*
+- *eine Rechnung schreiben / ausstellen* = to issue an invoice · *eine Rechnung bezahlen / begleichen*
+- *auf Rechnung kaufen* = to buy on invoice · Restaurant: *Die Rechnung, bitte!*
+- *eine Rechnung stellen* = to issue · ⚠️ a product *kostet*, an invoice doesn't
+
+> Bitte begleichen Sie die Rechnung bis zum 15. Dezember.
+> *(Please settle the invoice by 15 December.)*
+
+---
+
+**die Auftragsbestätigung** (pl. die Auftragsbestätigungen) — *order confirmation*
+- *eine Auftragsbestätigung anfordern / erstellen / prüfen* · ⚠️ not *recherchieren*
+- From *der Auftrag* + *die Bestätigung* (*bestätigen* = to confirm)
+
+> Bitte senden Sie uns eine Auftragsbestätigung zu.
+> *(Please send us an order confirmation.)*
+
+---
+
+**der Lieferschein** (pl. die Lieferscheine) — *delivery note*
+- The paper that comes with the goods and lists what was delivered
+- *einen Lieferschein erstellen / prüfen / mit der Bestellung vergleichen* · ⚠️ you pay the *Rechnung*, not the *Lieferschein*
+
+> Wir haben den Lieferschein mit unserer Bestellung verglichen: Es fehlen zehn Kartons.
+> *(We compared the delivery note with our order: ten boxes are missing.)*
+
+---
+
+**das Skonto** (pl. die Skonti / Skontos) — *early-payment discount*
+- Also *der Skonto* · *Skonto anbieten / gewähren / abziehen* · ⚠️ not *ausstellen* (that's for documents)
+- Typical: *2 % Skonto bei Zahlung innerhalb von 10 Tagen*
+
+> Bei Zahlung innerhalb von zehn Tagen gewähren wir 2 % Skonto.
+> *(If you pay within ten days, we grant a 2% early-payment discount.)*
+
+---
+
+**das Zahlungsziel** (pl. die Zahlungsziele) — *payment deadline / payment terms*
+- = the date by which an invoice must be paid · *das Zahlungsziel einhalten / berücksichtigen / angeben*
+- *ein Zahlungsziel von 30 Tagen*
+
+> Das Zahlungsziel beträgt 30 Tage ab Rechnungsdatum.
+> *(Payment is due within 30 days of the invoice date.)*
+
+---
+
+**das Bankkonto** (pl. die Bankkonten) — *bank account*
+- = *das Konto* · *die Bankverbindung* = bank details · *das Bankkonto angeben / eintragen / nennen*
+- ⚠️ not *abgeben*
+
+> Bitte geben Sie im Formular Ihr Bankkonto an.
+> *(Please state your bank account on the form.)*
+
+---
+
+**der Wareneingang** (pl. die Wareneingänge) — *goods receipt / goods-in*
+- The arrival of goods, and the department that checks it · *den Wareneingang prüfen / organisieren / dokumentieren*
+- ⚠️ not *bestellen*: the goods are already here
+
+> Im Wareneingang wird jede Lieferung genau geprüft.
+> *(Every delivery is checked carefully at goods-in.)*
+
+---
+
+**der Rabatt** (pl. die Rabatte) — *discount*
+- *einen Rabatt gewähren / anfragen / berechnen* · *10 % Rabatt auf + Akk.*
+- ⚠️ *befragen* is for people (to question someone)
+
+> Können Sie uns bei einer Bestellung von 500 Stück einen Rabatt gewähren?
+> *(Can you give us a discount on an order of 500 units?)*
+
+---
+
+#### Verbs
+
+**unterbreiten** — *to submit / to present (formal)*
+- Perfekt: **hat unterbreitet** · inseparable · *jemandem ein Angebot / einen Vorschlag unterbreiten*
+
+> Gerne unterbreiten wir Ihnen ein Angebot.
+> *(We'd be happy to submit a quote to you.)*
+
+---
+
+**feststellen** — *to notice / to find / to determine*
+- Perfekt: **hat festgestellt** · separable · = *bemerken, herausfinden*
+- *Mängel / einen Fehler feststellen* · *feststellen, dass …*
+
+> Beim Auspacken haben wir festgestellt, dass zwei Teile fehlen.
+> *(When unpacking, we noticed that two parts are missing.)*
+
+---
+
+**erteilen** — *to give / to grant (formal)*
+- Perfekt: **hat erteilt** · inseparable · *einen Auftrag / eine Genehmigung / eine Auskunft erteilen*
+
+> Die Firma hat uns den Auftrag erteilt.
+> *(The company gave us the contract.)*
+
+---
+
+**bestellen** — *to order*
+- Perfekt: **hat bestellt** · *Waren / ein Taxi / im Restaurant bestellen* · Noun: *die Bestellung*
+- ② *jemanden bestellen* = to send for someone
+
+> Wir möchten 30 Stück der blauen Stifte bestellen.
+> *(We'd like to order 30 of the blue pens.)*
+
+---
+
+**annehmen** — *to accept*
+- Perfekt: **hat angenommen** · separable · *nimmt an* · *ein Angebot / einen Auftrag / ein Paket annehmen*
+- ② to assume: *Ich nehme an, dass …*
+
+> Wir nehmen Ihr Angebot gerne an.
+> *(We're pleased to accept your offer.)*
+
+---
+
+**liefern** — *to deliver / to supply*
+- Perfekt: **hat geliefert** · *Waren liefern* · *der Lieferant* = supplier
+
+> Die Firma liefert die Ware innerhalb von drei Tagen.
+> *(The company delivers the goods within three days.)*
+
+---
+
+**bezahlen** — *to pay (for)*
+- Perfekt: **hat bezahlt** · *Waren / eine Rechnung bezahlen* · *bar / mit Karte bezahlen*
+
+> Ich habe die Rechnung schon online bezahlt.
+> *(I've already paid the invoice online.)*
+
+---
+
+**vereinbaren** — *to agree on / to arrange*
+- Perfekt: **hat vereinbart** · inseparable · *einen Termin / Liefertermin / Preis vereinbaren*
+- *wie vereinbart* = as agreed · Noun: *die Vereinbarung*
+
+> Wir haben einen Liefertermin für Montag vereinbart.
+> *(We've agreed a delivery date for Monday.)*
+
+---
+
+**abhalten** — *to hold (a meeting)*
+- Perfekt: **hat abgehalten** · separable · *hält ab* · *eine Sitzung / Besprechung / Konferenz abhalten*
+- ② *jemanden von etwas abhalten* = to keep someone from something
+
+> Die Abteilung hält jeden Montag eine Sitzung ab.
+> *(The department holds a meeting every Monday.)*
+
+---
+
+**einholen** — *to obtain / to request*
+- Perfekt: **hat eingeholt** · separable · *ein Angebot / Informationen / eine Genehmigung einholen*
+- ② to catch up with: *Ich habe ihn eingeholt.*
+
+> Vor der Bestellung sollten Sie mehrere Angebote einholen.
+> *(Before ordering, you should get several quotes.)*
+
+---
+
+**entgegennehmen** — *to receive / to accept*
+- Perfekt: **hat entgegengenommen** · separable · *nimmt entgegen* · *eine Lieferung / einen Anruf / Glückwünsche entgegennehmen*
+- = *in Empfang nehmen* (see K33)
+
+> Unser Lager kann die Lieferung nur vormittags entgegennehmen.
+> *(Our warehouse can only accept the delivery in the morning.)*
+
+---
+
+**aufgeben** — *to place (an order) / to post (a parcel)*
+- Perfekt: **hat aufgegeben** · separable · *gibt auf* · *eine Bestellung aufgeben* · *ein Paket bei der Post aufgeben*
+- ② to give up: *das Rauchen aufgeben*
+
+> Ich habe die Bestellung gestern online aufgegeben.
+> *(I placed the order online yesterday.)*
+
+---
+
+**beheben** — *to fix / to remedy*
+- Perfekt: **hat behoben** · inseparable · *einen Fehler / einen Schaden / ein Problem beheben*
+
+> Der Techniker hat den Fehler schnell behoben.
+> *(The technician fixed the fault quickly.)*
+
+---
+
+**begleichen** — *to settle / to pay (formal)*
+- Perfekt: **hat beglichen** · inseparable · *eine Rechnung / Schulden begleichen* · = *bezahlen*
+
+> Bitte begleichen Sie den offenen Betrag innerhalb von zehn Tagen.
+> *(Please settle the outstanding amount within ten days.)*
+
+---
+
+**erstellen** — *to create / to draw up*
+- Perfekt: **hat erstellt** · inseparable · *eine Rechnung / einen Lieferschein / einen Plan erstellen*
+
+> Die Buchhaltung erstellt die Rechnung nach der Lieferung.
+> *(Accounts draw up the invoice after delivery.)*
+
+---
+
+**prüfen** — *to check / to examine*
+- Perfekt: **hat geprüft** · = *kontrollieren* · *die Ware / eine Rechnung / den Wareneingang prüfen*
+- *überprüfen* = to double-check
+
+> Bitte prüfen Sie die Ware sofort nach Erhalt.
+> *(Please check the goods immediately after receiving them.)*
+
+---
+
+**gewähren** — *to grant / to give (formal)*
+- Perfekt: **hat gewährt** · inseparable · *Rabatt / Skonto / eine Garantie gewähren*
+- ⚠️ not used with *Waren*
+
+> Wir gewähren Stammkunden 5 % Rabatt.
+> *(We give regular customers a 5% discount.)*
+
+---
+
+**abziehen** — *to deduct*
+- Perfekt: **hat abgezogen** · separable · *zieht ab* · *Skonto vom Rechnungsbetrag abziehen*
+- ② to pull off, to remove
+- = *minus* · *Ich ziehe den Rabatt vom Gesamtpreis ab.* (1.000 € – 20 % = 800 €)
+
+> Sie dürfen 2 % Skonto vom Rechnungsbetrag abziehen.
+> *(You may deduct 2% from the invoice amount.)*
+
+---
+
+**ausstellen** — *to issue (a document)*
+- Perfekt: **hat ausgestellt** · separable · *eine Rechnung / ein Zeugnis / einen Pass ausstellen*
+- ② to exhibit: *Bilder ausstellen* · Noun: *die Ausstellung*
+
+> Das Unternehmen stellt die Rechnung am Monatsende aus.
+> *(The company issues the invoice at the end of the month.)*
+
+---
+
+**erfolgen** — *to take place / to be made (formal)*
+- Perfekt: **ist erfolgt** · ⚠️ **no object**: the action itself is the subject
+- *Die Zahlung / Lieferung erfolgt …* = *Die Zahlung wird gemacht …*
+
+> Die Zahlung erfolgt per Überweisung.
+> *(Payment is made by bank transfer.)*
+
+---
+
+**angeben** — *to state / to give (information)*
+- Perfekt: **hat angegeben** · separable · *gibt an* · *das Bankkonto / den Grund / das Zahlungsziel angeben*
+- ② to show off (colloquial)
+
+> Bitte geben Sie bei der Überweisung die Rechnungsnummer an.
+> *(Please give the invoice number with your transfer.)*
+
+---
+
+**eintragen** — *to enter / to fill in*
+- Perfekt: **hat eingetragen** · separable · *trägt ein* · *in ein Formular / eine Liste eintragen*
+
+> Tragen Sie hier bitte Ihre Bankverbindung ein.
+> *(Please enter your bank details here.)*
+
+---
+
+**nachliefern** — *to deliver later / to send the rest*
+- Perfekt: **hat nachgeliefert** · separable · Noun: *die Nachlieferung*
+
+> Die fehlenden Teile werden nächste Woche nachgeliefert.
+> *(The missing parts will be delivered next week.)*
+
+---
+
+**anfragen** — *to ask for / to request*
+- Perfekt: **hat angefragt** · separable · *ein Angebot / einen Rabatt anfragen* · *bei jemandem anfragen*
+- Noun: *die Anfrage* = enquiry
+
+> Wir möchten ein Angebot für 200 Bürostühle anfragen.
+> *(We'd like to request a quote for 200 office chairs.)*
+
+---
+
+**stornieren** — *to cancel*
+- Perfekt: **hat storniert** · *eine Bestellung / einen Auftrag / eine Lieferung / eine Buchung stornieren*
+- ⚠️ not *ein Angebot* · Noun: *die Stornierung*
+
+> Leider müssen wir unsere Bestellung stornieren.
+> *(Unfortunately we have to cancel our order.)*
+
+---
+
+**zusichern** — *to guarantee / to assure*
+- Perfekt: **hat zugesichert** · separable · *jemandem etwas zusichern* · *eine Lieferung bis Freitag zusichern*
+
+> Der Lieferant hat uns die Lieferung bis Freitag zugesichert.
+> *(The supplier has guaranteed us delivery by Friday.)*
+
+---
+
+**versichern** — *to insure*
+- Perfekt: **hat versichert** · inseparable · *eine Lieferung / ein Auto versichern* · *die Versicherung*
+- ② to assure (= *versprechen*): *Ich versichere Ihnen, dass …* · *Er versichert, dass er nächste Woche Schokolade mitbringt.*
+
+> Wertvolle Lieferungen sollte man immer versichern.
+> *(You should always insure valuable deliveries.)*
+
+---
+
+**berechnen** — *to calculate / to charge*
+- Perfekt: **hat berechnet** · inseparable · *einen Rabatt / die Kosten berechnen*
+- ② to charge: *Für den Versand berechnen wir 5 Euro.*
+
+> Der Rabatt wird automatisch berechnet.
+> *(The discount is calculated automatically.)*
+
+---
+
+**bestätigen** — *to confirm*
+- Perfekt: **hat bestätigt** · inseparable · *einen Auftrag / Termin / den Erhalt bestätigen*
+- Noun: *die Bestätigung*
+
+> Wir bestätigen hiermit Ihren Auftrag vom 20. November.
+> *(We hereby confirm your order of 20 November.)*
+
+---
+
+**zusenden** — *to send (to someone)*
+- Perfekt: **hat zugesandt / zugesendet** · separable · = *zuschicken* · *jemandem etwas zusenden*
+
+> Wir senden Ihnen die Unterlagen per E-Mail zu.
+> *(We'll send you the documents by e-mail.)*
+
+---
+
+**erhalten** — *to receive*
+- Perfekt: **hat erhalten** · inseparable · *erhält* · = *bekommen* (more formal)
+- *die Ware / einen Auftrag erhalten* · *nach Erhalt der Rechnung* = after receipt of the invoice
+
+> Wir haben Ihre Lieferung heute erhalten.
+> *(We received your delivery today.)*
+
+---
+
+**abstellen** — *to put down / to leave (somewhere)*
+- Perfekt: **hat abgestellt** · separable · *ein Paket vor der Tür abstellen*
+- ② to switch off: *die Heizung abstellen* · ③ to park: *das Auto abstellen*
+
+> Der Paketbote hat das Paket vor der Tür abgestellt.
+> *(The courier left the parcel outside the door.)*
+
+---
+
+#### Phrases
+
+**bezugnehmend auf + Akk.** — *with reference to (formal letters)*
+- Also written *Bezug nehmend auf* · = *in Bezug auf, mit Bezug auf* · see *Bezug nehmen auf* (K27)
+
+> Bezugnehmend auf Ihr Angebot vom 3. November bestellen wir folgende Artikel.
+> *(With reference to your quote of 3 November, we are ordering the following items.)*
+
+---
+
+**Vielen Dank, dass Sie …** — *Thank you for … (+ verb)*
+- Verb at the end (dass-clause) · = *Vielen Dank für + Akk.* → *Vielen Dank für Ihr Angebot.*
+
+> Vielen Dank, dass Sie uns so schnell ein Angebot unterbreitet haben.
+> *(Thank you for sending us a quote so quickly.)*
+
+---
+
+**eine Rechnung stellen** — *to issue an invoice / to bill*
+- Perfekt: **hat eine Rechnung gestellt** · = *eine Rechnung ausstellen / schreiben*
+- *jemandem etwas in Rechnung stellen* = to charge someone for something
+
+> Wir stellen Ihnen die Reparatur in Rechnung.
+> *(We will charge you for the repair.)*
+
+---
+
+
+
+## Klasse K41 — Bestellung, Garantie & Lieferbedingungen (Orders, Warranty & Terms of Delivery)
+
+### Vocabulary
+
+---
+
+#### Nouns
+
+**die Versandkosten** (Plural) — *shipping costs*
+- = the cost of sending goods · *versandkostenfrei* = free shipping · *der Versand* = dispatch
+
+> Ab einem Bestellwert von 50 Euro entfallen die Versandkosten.
+> *(Shipping is free on orders of 50 euros or more.)*
+
+---
+
+**die Herstellergarantie** (pl. die Herstellergarantien) — *manufacturer's guarantee*
+- *der Hersteller* = manufacturer · *eine Herstellergarantie von 24 Monaten*
+
+> Auf das Gerät gibt es 24 Monate Herstellergarantie.
+> *(The device comes with a 24-month manufacturer's guarantee.)*
+
+---
+
+**die Garantie** (pl. die Garantien) — *guarantee*
+- **Voluntary** promise from the **manufacturer** (*Hersteller*) · often free, sometimes it can be extended for extra money
+- *auf + Akk. Garantie geben* · *Das Handy hat noch Garantie.*
+- ⚠️ ≠ *die Gewährleistung* (legal, from the seller)
+
+> Der Hersteller gibt drei Jahre Garantie auf den Akku.
+> *(The manufacturer gives a three-year guarantee on the battery.)*
+
+---
+
+**die Gewährleistung** (pl. die Gewährleistungen) — *statutory warranty*
+- **Required by law**: the **seller** (*Verkäufer*) is liable for defects for **2 years** · free, you can't remove it
+- Verb: *gewährleisten* = to guarantee, to ensure
+
+> Innerhalb der Gewährleistung muss der Händler das defekte Handy reparieren.
+> *(Within the warranty period, the retailer has to repair the faulty phone.)*
+
+---
+
+**das Rechnungsdatum** (pl. die Rechnungsdaten) — *invoice date*
+
+> Bitte zahlen Sie innerhalb von 14 Tagen ab Rechnungsdatum.
+> *(Please pay within 14 days of the invoice date.)*
+
+---
+
+**die Stückzahl** (pl. die Stückzahlen) — *number of units / quantity*
+- = *die Menge, die Anzahl* · *das Stück* = piece, unit · *in großen Stückzahlen*
+
+> Ab einer Stückzahl von 100 gewähren wir 10 % Rabatt.
+> *(We give a 10% discount on orders of 100 units or more.)*
+
+---
+
+**die Nachfrage** (pl. die Nachfragen) — *demand (economics)*
+- *große / geringe Nachfrage nach + Dat.* · Opposite: *das Angebot* → *Angebot und Nachfrage* = supply and demand
+- ② follow-up question: *Auf Nachfrage hat er es erklärt.*
+
+> Die Nachfrage nach E-Bikes ist stark gestiegen.
+> *(Demand for e-bikes has risen sharply.)*
+
+---
+
+**der Vorrat** (pl. die Vorräte) — *stock / supply*
+- *solange der Vorrat reicht* = while stocks last · *auf Vorrat kaufen* = to stock up
+- Adjective: *vorrätig*
+
+> Das Angebot gilt nur, solange der Vorrat reicht.
+> *(The offer is only valid while stocks last.)*
+
+---
+
+**die Zahlungsbedingungen** (Plural) — *payment terms*
+- The rules for paying: deadline (*Zahlungsziel*), *Skonto*, *auf Rechnung* …
+
+> Unsere Zahlungsbedingungen: 30 Tage netto oder 2 % Skonto bei Zahlung innerhalb von 10 Tagen.
+> *(Our payment terms: 30 days net, or 2% discount for payment within 10 days.)*
+
+---
+
+**die Mehrwertsteuer** (kein Plural) — *VAT (value added tax)*
+- Abbreviation: *MwSt.* · *inkl. MwSt.* = including VAT · *zzgl. MwSt.* = plus VAT
+- In Germany: 19 % (7 % for food, books …)
+
+> Alle Preise verstehen sich inkl. MwSt.
+> *(All prices include VAT.)*
+
+---
+
+**die Einschränkung** (pl. die Einschränkungen) — *restriction / limitation*
+- Verb: *einschränken* = to limit · *ohne Einschränkung* = without restriction
+
+> Wegen der Bauarbeiten gibt es Einschränkungen im Busverkehr.
+> *(There are restrictions on bus services because of the construction work.)*
+
+---
+
+**der Gesamtpreis** (pl. die Gesamtpreise) — *total price*
+- = *der Endpreis* · *gesamt* = total, whole
+
+> Der Gesamtpreis beträgt 1.250 Euro inklusive Versand.
+> *(The total price is 1,250 euros including shipping.)*
+
+---
+
+**die Artikelnummer** (pl. die Artikelnummern) — *item number / product code*
+- *der Artikel* = item, product (also: article in a newspaper)
+
+> Bitte geben Sie bei der Bestellung immer die Artikelnummer an.
+> *(Please always give the item number when you order.)*
+
+---
+
+**das Wartungszentrum** (pl. die Wartungszentren) — *service centre*
+- *die Wartung* = maintenance · *warten* = ② to maintain, to service (a machine)
+
+> Das nächste Wartungszentrum ist in Stuttgart.
+> *(The nearest service centre is in Stuttgart.)*
+
+---
+
+**die Erteilung** (kein Plural) — *granting / placing (of an order)*
+- Noun of *erteilen* (= *geben*, formal) · *die Auftragserteilung* = placing of an order
+
+> Nach Erteilung des Auftrags liefern wir innerhalb einer Woche.
+> *(Once the order has been placed, we deliver within a week.)*
+
+---
+
+#### Verbs
+
+**verstauchen** — *to sprain*
+- Perfekt: **hat verstaucht** · usually reflexive with dative: *sich (Dat.) den Knöchel / die Hand verstauchen*
+
+> Neymar hat sich schon oft den Knöchel verstaucht.
+> *(Neymar has often sprained his ankle.)*
+
+---
+
+**einschränken** — *to limit / to restrict*
+- Perfekt: **hat eingeschränkt** · separable · = *limitieren, begrenzen* · *sich einschränken* = to cut back
+
+> Die Anzahl der Produkte ist eingeschränkt.
+> *(The number of products is limited.)*
+
+---
+
+**beraten** — *to advise*
+- Perfekt: **hat beraten** · inseparable · *berät* · *jemanden beraten* · *sich beraten lassen* = to get advice
+- Noun: *die Beratung* · *der Berater* = consultant
+
+> Unser Kundendienst berät Sie gerne.
+> *(Our customer service team will be happy to advise you.)*
+
+---
+
+**mitteilen** — *to inform / to let know*
+- Perfekt: **hat mitgeteilt** · separable · *jemandem etwas mitteilen* (Dat. + Akk.) · Noun: *die Mitteilung*
+
+> Den genauen Liefertermin teilen wir Ihnen noch separat mit.
+> *(We will let you know the exact delivery date separately.)*
+
+---
+
+**klauen** — *to steal / to nick (colloquial)*
+- Perfekt: **hat geklaut** · = *stehlen* (neutral) · Only in everyday speech, not in letters
+
+> Mir wurde im Bus das Handy geklaut.
+> *(My phone was nicked on the bus.)*
+
+---
+
+**sich (Dat.) etwas abgewöhnen** — *to give up (a habit)*
+- Perfekt: **hat sich abgewöhnt** · separable · *sich das Rauchen abgewöhnen*
+- Opposite: *sich etwas angewöhnen* = to get into a habit · *die Gewohnheit* = habit
+
+> Man kann sich das Rauchen durch spezielle Pflaster abgewöhnen.
+> *(You can give up smoking with special patches.)*
+
+---
+
+#### Adjectives & Adverbs
+
+**verfügbar** — *available*
+- = *erhältlich, vorhanden* · *zur Verfügung stehen* = to be available · Noun: *die Verfügbarkeit*
+
+> Das Modell ist in drei Farben verfügbar.
+> *(The model is available in three colours.)*
+
+---
+
+**vorrätig** — *in stock*
+- = *auf Lager, verfügbar* (the goods are already there) · *etwas vorrätig haben*
+
+> Zara hat viele Jacken vorrätig.
+> *(Zara has lots of jackets in stock.)*
+
+---
+
+**lieferbar** — *available (for delivery)*
+- = can be delivered · *sofort lieferbar* = available for immediate delivery · *nicht lieferbar* = out of stock
+
+> Der Drucker ist leider erst ab Januar lieferbar.
+> *(Unfortunately the printer won't be available until January.)*
+
+---
+
+**wunschgemäß** — *as requested*
+- = *wie gewünscht* (formal, letters) · *-gemäß* = according to → *vertragsgemäß, termingemäß*
+
+> Wir haben Ihre Bestellung wunschgemäß geändert.
+> *(We have changed your order as requested.)*
+
+---
+
+#### Phrases
+
+**auf Rechnung (kaufen / bezahlen)** — *(to buy / pay) on invoice*
+- You get the goods first and pay later, after you receive the invoice
+- Opposite: *per Vorkasse* = payment in advance
+
+> Neukunden können bei uns auch auf Rechnung bestellen.
+> *(New customers can also order from us on invoice.)*
+
+---
+
+**ab Lager** — *ex stock / from stock (available now)*
+- The goods are in the warehouse and can be sent immediately · ⚠️ business language
+
+> Alle Artikel sind ab Lager lieferbar.
+> *(All items can be delivered from stock.)*
+
+---
+
+## Klasse K43 — Nachhaltigkeit & Konsum (Sustainability & Consumption)
+
+### Vocabulary
+
+#### Nouns
+
+**das Siegel** (pl. die Siegel) — *label / seal (of quality)*
+- A sign on a product that guarantees something: *Bio-Siegel*, *Fairtrade-Siegel*, *100 % Baumwolle*
+- ② seal (on a letter or document)
+
+> Achten Sie beim Einkaufen auf das Bio-Siegel.
+> *(Look out for the organic label when you shop.)*
+
+---
+
+**die Marke** (pl. die Marken) — *brand*
+- *Nike und Adidas sind bekannte Marken.* · *der Markenname* = brand name · *Markenkleidung* = designer/brand-name clothes
+- ② stamp (*die Briefmarke*)
+
+> Viele Jugendliche kaufen nur Kleidung von teuren Marken.
+> *(Many young people only buy clothes from expensive brands.)*
+
+---
+
+**die Plakette** (pl. die Plaketten) — *badge / sticker (official)*
+- e.g. *die Umweltplakette* = the emissions sticker on a car windscreen (needed in many city centres)
+
+> Ohne grüne Plakette darf man nicht in die Innenstadt fahren.
+> *(Without a green sticker you're not allowed to drive into the city centre.)*
+
+---
+
+**die Einhaltung** (kein Plural) — *compliance / keeping (to rules, deadlines)*
+- Noun of *einhalten* · *die Einhaltung der Regeln / der Frist / von Standards*
+
+> Das Siegel garantiert die Einhaltung von Umweltstandards.
+> *(The label guarantees compliance with environmental standards.)*
+
+---
+
+**der Ausstoß** (kein Plural) — *emission(s) / output*
+- *der CO₂-Ausstoß* = CO₂ emissions · Verb: *ausstoßen*
+
+> Elektroautos haben einen geringeren CO₂-Ausstoß.
+> *(Electric cars have lower CO₂ emissions.)*
+
+---
+
+**die Auswirkung** (pl. die Auswirkungen) — *effect / impact*
+- *eine Auswirkung auf + Akk. haben* · = *der Effekt*, *die Folge*
+- ⚠️ Not *der Grund* (= the cause). Grund → Auswirkung (cause → effect)
+
+> Die Inflation hat eine starke Auswirkung auf die Menschen.
+> *(Inflation has a strong impact on people.)*
+
+---
+
+**die Gewohnheit** (pl. die Gewohnheiten) — *habit*
+- = *die Routine* · *die Gewohnheit haben, … zu + Inf.* · *seine Gewohnheiten ändern* · *aus Gewohnheit* = out of habit
+- Also in the B1 notes.
+
+> Ich habe die Gewohnheit, morgens zwei Kaffees zu trinken.
+> *(I'm in the habit of drinking two coffees in the morning.)*
+
+---
+
+**die Ressourcenschonung** (kein Plural) — *conservation of resources*
+- From *schonen* (to protect, to use carefully) + *die Ressourcen* (resources: water, energy, raw materials)
+
+> Recycling trägt zur Ressourcenschonung bei.
+> *(Recycling helps to conserve resources.)*
+
+---
+
+**die Umweltverschmutzung** (kein Plural) — *pollution*
+- *verschmutzen* = to pollute / make dirty · Opposite: *der Umweltschutz*
+
+> Plastikmüll ist eine große Ursache für Umweltverschmutzung.
+> *(Plastic waste is a major cause of pollution.)*
+
+---
+
+**das Düngemittel** (pl. die Düngemittel) — *fertiliser*
+- = *der Dünger* · *chemische Düngemittel* · Bio farming uses no chemical fertilisers
+
+> In der Bio-Landwirtschaft sind chemische Düngemittel verboten.
+> *(Chemical fertilisers are banned in organic farming.)*
+
+---
+
+**der Artenschutz** (kein Plural) — *protection of species*
+- *die Art* = species · *vom Aussterben bedroht* = threatened with extinction
+
+> Der Artenschutz ist wichtig, damit Bienen nicht aussterben.
+> *(Protecting species is important so that bees don't die out.)*
+
+---
+
+**die Arbeitsbedingungen** (pl.) — *working conditions*
+- *faire / schlechte Arbeitsbedingungen* · usually plural · Also in the B1 notes.
+
+> Fairtrade-Produkte garantieren faire Arbeitsbedingungen.
+> *(Fairtrade products guarantee fair working conditions.)*
+
+---
+
+**die Stärkung** (kein Plural) — *strengthening / boost*
+- From *stärken* · *die Stärkung der lokalen Wirtschaft* = boosting the local economy
+
+> Regionale Produkte führen zur Stärkung der lokalen Wirtschaft.
+> *(Regional products lead to a boost for the local economy.)*
+
+---
+
+**der Landwirt** (pl. die Landwirte) — *farmer* — (female: die Landwirtin, pl. -innen)
+- = *der Bauer* · *die Landwirtschaft* = agriculture
+
+> Bei fairem Handel werden die Landwirte fair bezahlt.
+> *(With fair trade, farmers are paid fairly.)*
+
+---
+
+**die Wohltätigkeit** (kein Plural) — *charity*
+- *für wohltätige Zwecke spenden* = to donate for charitable causes
+
+> Angelina Jolie trägt viel zur Wohltätigkeit bei.
+> *(Angelina Jolie contributes a lot to charity.)*
+
+---
+
+**die Zusammenarbeit** (kein Plural) — *cooperation / working together*
+- *Wir freuen uns auf die weitere Zusammenarbeit.* = standard closing line in business letters
+
+> Vielen Dank für die gute Zusammenarbeit!
+> *(Thank you for the good cooperation!)*
+
+---
+
+**die Unterschrift** (pl. die Unterschriften) — *signature*
+- Verb: *unterschreiben* (hat unterschrieben) · *Bitte bestätigen Sie den Empfang mit Ihrer Unterschrift.*
+
+> Der Lieferschein braucht die Unterschrift des Kunden.
+> *(The delivery note needs the customer's signature.)*
+
+---
+
+**der Einzelpreis** (pl. die Einzelpreise) — *unit price*
+- The price for one item · Einzelpreis × Stückzahl = *Gesamtpreis*
+
+> Der Einzelpreis beträgt 12 Euro, bei 10 Stück also 120 Euro.
+> *(The unit price is 12 euros, so 120 euros for 10 items.)*
+
+---
+
+**der Rechnungseingang** (kein Plural) — *receipt of the invoice*
+- *zahlbar innerhalb von 30 Tagen nach Rechnungseingang* = payable within 30 days of receiving the invoice
+
+> Bitte zahlen Sie innerhalb von 30 Tagen nach Rechnungseingang.
+> *(Please pay within 30 days of receiving the invoice.)*
+
+---
+
+#### Verbs
+
+**befragen** — *to question / to interview / to survey*
+- Perfekt: **hat befragt** · inseparable · *jemanden zu + Dat. / über + Akk. befragen* · *die Befragung* = survey
+- ⚠️ Always a **person** as object (not *einen Rabatt befragen*)
+
+> Die Polizei befragt den Zeugen, was er gesehen hat.
+> *(The police question the witness about what he saw.)*
+
+---
+
+**ausstoßen** — *to emit / to give off*
+- Perfekt: **hat ausgestoßen** · separable · *stößt aus* · *Abgase / CO₂ ausstoßen*
+
+> Das Auto stößt viel CO₂ aus.
+> *(The car emits a lot of CO₂.)*
+
+---
+
+**verschwenden** — *to waste*
+- Perfekt: **hat verschwendet** · *Zeit / Geld / Energie / Lebensmittel verschwenden* · *die Verschwendung*
+
+> Ich habe viel Zeit auf TikTok verschwendet.
+> *(I've wasted a lot of time on TikTok.)*
+
+---
+
+**überschätzen** — *to overestimate*
+- Perfekt: **hat überschätzt** · inseparable · = to think something is bigger / better than it really is
+
+> Ich habe zehn Eier gekauft, aber nur fünf gegessen – ich habe meinen Hunger überschätzt.
+> *(I bought ten eggs but only ate five – I overestimated my hunger.)*
+
+---
+
+**unterschätzen** — *to underestimate*
+- Perfekt: **hat unterschätzt** · inseparable · = to think something is smaller / worse than it really is
+- Opposite: *überschätzen*
+
+> Ich dachte, die Mannschaft ist schwach, aber sie hat gewonnen. Ich habe sie unterschätzt.
+> *(I thought the team was weak, but they won. I underestimated them.)*
+
+---
+
+**schonen** — *to protect / to go easy on / to conserve*
+- Perfekt: **hat geschont** · = *schützen*, carefully use · *die Umwelt / Ressourcen / die Haut schonen* · *sich schonen* = to take it easy (when ill)
+
+> Sonnencreme schont die Haut.
+> *(Sun cream protects the skin.)*
+
+---
+
+**sinken** — *to sink / to fall, to drop*
+- Perfekt: **ist gesunken** · *sank* · Opposite: *steigen* · *Die Preise / Temperaturen sinken.*
+
+> Die Titanic ist 1912 gesunken. Die Temperatur ist stark gesunken.
+> *(The Titanic sank in 1912. The temperature has dropped sharply.)*
+
+---
+
+**zu etwas beitragen** — *to contribute to something*
+- Perfekt: **hat beigetragen** · separable · *trägt bei* · *zu + Dat.* → *zum Umweltschutz, zur Digitalisierung* · *der Beitrag*
+
+> Greta Thunberg trägt viel zum Umweltschutz bei.
+> *(Greta Thunberg contributes a lot to environmental protection.)*
+
+---
+
+#### Adjectives & Adverbs
+
+**überflüssig** — *unnecessary / superfluous*
+- = *unnötig* · *Es ist überflüssig, … zu + Inf.*
+
+> Es ist überflüssig, so viel einzukaufen.
+> *(It's unnecessary to buy so much.)*
+
+---
+
+**künftig** — *future / in future*
+- = *zukünftig* · adjective: *künftige Generationen* · adverb: *Künftig arbeite ich mehr von zu Hause.*
+
+> Wir müssen die Umwelt für künftige Generationen schützen.
+> *(We must protect the environment for future generations.)*
+
+---
+
+**konventionell** — *conventional / traditional*
+- = *herkömmlich*, the usual way · *konventionelle Landwirtschaft* = non-organic farming (opposite of *bio*)
+- ⚠️ Not quite *altmodisch* (old-fashioned, negative); konventionell is neutral
+
+> Konventioneller Unterricht findet mit Tafel und Kreide statt.
+> *(Conventional lessons take place with a blackboard and chalk.)*
+
+---
+
+**umweltfreundlich** — *environmentally friendly*
+- = *ökologisch*, *nachhaltig* (gut für die Umwelt) · Opposite: *umweltschädlich* · Also in the B1 notes.
+
+> Fahrradfahren ist umweltfreundlicher als Autofahren.
+> *(Cycling is more environmentally friendly than driving.)*
+
+---
+
+**netto** — *net (without tax)*
+- *die Summe netto* = net total · Opposite: *brutto* (incl. MwSt.) · netto + MwSt. = brutto
+
+> Die Summe netto beträgt 1.000 Euro, mit 19 % MwSt. also 1.190 Euro brutto.
+> *(The net total is 1,000 euros, so 1,190 euros gross with 19% VAT.)*
 
 ---

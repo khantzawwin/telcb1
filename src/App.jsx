@@ -31,6 +31,7 @@ import B2Zeitpraepositionen from './pages/b2/B2Zeitpraepositionen'
 import B2Doppelkonnektoren from './pages/b2/B2Doppelkonnektoren'
 import B2Passiv from './pages/b2/B2Passiv'
 import B2Kausal from './pages/b2/B2Kausal'
+import B2Modalsaetze from './pages/b2/B2Modalsaetze'
 import B2NomenVerb from './pages/b2/B2NomenVerb'
 
 // /grammar shows the current level's grammar
@@ -73,6 +74,7 @@ function AppRoutes() {
                 <Route path="/grammar/b2/doppelkonnektoren" element={<B2Page><B2Doppelkonnektoren /></B2Page>} />
                 <Route path="/grammar/b2/passiv" element={<B2Page><B2Passiv /></B2Page>} />
                 <Route path="/grammar/b2/kausal" element={<B2Page><B2Kausal /></B2Page>} />
+                <Route path="/grammar/b2/modal" element={<B2Page><B2Modalsaetze /></B2Page>} />
                 <Route path="/grammar/b2/nomenverb" element={<B2Page><B2NomenVerb /></B2Page>} />
                 <Route path="/grammar/b2/*" element={<Navigate to="/grammar" replace />} />
                 <Route path="/grammar/topic/:topicId" element={<GrammarTopic />} />

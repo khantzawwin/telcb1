@@ -104,6 +104,10 @@ function Hauptsatz() {
         <Ex de="Ich trinke heute Tee, ich bin nämlich erkältet." en="I'm drinking tea today – I have a cold, you see." />
         <p className="text-sm text-gray-500 mt-2">
           ⚠️ <em>nämlich</em> <strong>never</strong> goes in position 1. ✗ <em>Nämlich bin ich erkältet.</em>
+          <br />⚠️ <em>nämlich</em> already means <em>weil</em>, so <strong>never use both together</strong>.
+          ✗ <em>Ich bin in Deutschland, weil ich nämlich hier arbeiten möchte.</em>
+          ✓ <em>Ich bin in Deutschland, ich möchte nämlich hier arbeiten.</em>
+          ✓ <em>Ich bin in Deutschland, weil ich hier arbeiten möchte.</em>
         </p>
       </SectionCard>
       <SectionCard num="3" title="deshalb · deswegen · daher · darum · folglich — Folge" formula="Grund, deshalb + Verb + Subjekt …">
@@ -165,5 +169,6 @@ const EXERCISES = [
   { id: 'ka17', usage: 'da', question: '___ ich kein Auto habe, fahre ich mit dem Bus.', options: ['Da', 'Denn', 'Deshalb', 'Wegen'], answer: 'Da', explanation: 'Nebensatz at the start with verb at the end (habe) → Da. denn can\'t start a sentence.' },
   { id: 'ka18', usage: 'deswegen', question: 'Die Firma hat viel Umsatz gemacht, deswegen ___ alle Mitarbeiter einen Bonus.', options: ['bekommen', 'bekommen sie', 'sie bekommen', 'bekommt'], answer: 'bekommen', explanation: 'deswegen in position 1 → verb next: deswegen bekommen alle Mitarbeiter …' },
   { id: 'ka19', usage: 'so … dass', question: 'Er war ___ müde, dass er sofort eingeschlafen ist.', options: ['so', 'sodass', 'zu', 'sehr'], answer: 'so', explanation: 'so + Adjektiv …, dass.' },
+  { id: 'ka21', usage: 'nämlich', question: 'Welcher Satz ist richtig?', options: ['Ich bin in Deutschland, ich möchte nämlich hier arbeiten.', 'Ich bin in Deutschland, weil ich nämlich hier arbeiten möchte.', 'Ich bin in Deutschland, nämlich ich möchte hier arbeiten.', 'Ich bin in Deutschland, denn ich möchte nämlich hier arbeiten.'], answer: 'Ich bin in Deutschland, ich möchte nämlich hier arbeiten.', explanation: 'nämlich = weil, so don\'t combine it with weil or denn. It goes after the verb in a main clause.' },
   { id: 'ka20', usage: 'weil', question: 'Ich lerne Deutsch, weil ich in Deutschland arbeiten ___.', options: ['möchte', 'möchte ich', 'ich möchte', 'möchten'], answer: 'möchte', explanation: 'weil → the conjugated verb (the modal) goes to the very end.' },
 ]

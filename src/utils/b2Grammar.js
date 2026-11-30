@@ -63,6 +63,12 @@ export const B2_TOPICS = [
     sessionKey: 'b2_kausal',
   },
   {
+    id: 'modal',
+    title: 'Modalsätze',
+    subtitle: 'Wie? · indem · dadurch, dass · durch + Akkusativ',
+    sessionKey: 'b2_modal',
+  },
+  {
     id: 'nomenverb',
     title: 'Nomen-Verb-Verbindungen',
     subtitle: 'zur Verfügung stellen · in Kauf nehmen · zur Sprache kommen …',
