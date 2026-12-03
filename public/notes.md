@@ -15813,3 +15813,365 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 > *(The net total is 1,000 euros, so 1,190 euros gross with 19% VAT.)*
 
 ---
+
+## Klasse K45 — Reklamation, Messe & Vorsilben ver-/zer- (Complaints, Trade Fairs & the Prefixes ver-/zer-)
+
+### Vocabulary
+
+#### Nouns
+
+**die Rückerstattung** (pl. die Rückerstattungen) — *refund*
+- = you get your money back · Verb: *(zu)rückerstatten* · *eine Rückerstattung beantragen / erhalten*
+
+> Wenn die Ware Mängel hat, bekommen Sie eine Rückerstattung des Kaufpreises.
+> *(If the goods are faulty, you get a refund of the purchase price.)*
+
+---
+
+**die Entschädigung** (pl. die Entschädigungen) — *compensation*
+- Verb: *entschädigen* · *als Entschädigung* = as compensation · ≈ *die Wiedergutmachung*
+
+> Als Entschädigung für die Verspätung erhalten Sie einen Gutschein über 20 Euro.
+> *(As compensation for the delay you'll receive a 20-euro voucher.)*
+
+---
+
+**die Wiedergutmachung** (kein Plural) — *amends / compensation (to make up for a mistake)*
+- From *wieder gut machen* = to make good again · e.g. a discount so that the customer is satisfied again
+
+> Als kleine Wiedergutmachung gewähren wir Ihnen 10 % Rabatt auf Ihre nächste Bestellung.
+> *(To make amends, we're giving you 10% off your next order.)*
+
+---
+
+**die Unannehmlichkeit** (pl. die Unannehmlichkeiten) — *inconvenience*
+- = an unpleasant situation · Standard phrase: *Wir entschuldigen uns für die Unannehmlichkeiten.*
+
+> Wir entschuldigen uns für die Unannehmlichkeiten, die dadurch entstanden sind.
+> *(We apologise for the inconvenience this has caused.)*
+
+---
+
+**die Verzögerung** (pl. die Verzögerungen) — *delay*
+- = *die Verspätung* · *die Lieferverzögerung* = delivery delay · Verb: *sich verzögern*
+
+> Wegen der vielen Softwarefehler kam es zu dieser Verzögerung.
+> *(Because of the many software errors, this delay occurred.)*
+
+---
+
+**der Kratzer** (pl. die Kratzer) — *scratch*
+- Verb: *zerkratzen* · *Das Display hat einen Kratzer.*
+
+> Das neue Handy hatte schon bei der Lieferung einen Kratzer.
+> *(The new phone already had a scratch when it was delivered.)*
+
+---
+
+**die Absicht** (pl. die Absichten) — *intention*
+- = *die Intention, der Plan* · *die Absicht haben, … zu + Inf.* · *mit Absicht* = on purpose · Also in the B1 notes.
+
+> Wir haben die Absicht, auf der Messe neue Kunden zu gewinnen.
+> *(We intend to win new customers at the trade fair.)*
+
+---
+
+**die Messe** (pl. die Messen) — *trade fair*
+- Where products are presented or events on one topic take place · *auf einer Messe ausstellen*
+- ② (church) mass
+
+> Auf der Messe in Frankfurt präsentieren viele Firmen ihre neuen Produkte.
+> *(Many companies present their new products at the trade fair in Frankfurt.)*
+
+---
+
+**die Fachmesse** (pl. die Fachmessen) — *specialist trade fair*
+- Only for certain industries (*Branchen*) or professional groups, often not open to the public
+
+> Die Fachmesse ist nur für Besucher aus der Baubranche.
+> *(The trade fair is only for visitors from the construction industry.)*
+
+---
+
+**der Stand** (pl. die Stände) — *stand / booth*
+- A table with flyers and information, e.g. at a trade fair: *der Messestand*
+- ② state, level: *der aktuelle Stand*
+
+> Besuchen Sie uns an unserem Stand in Halle 3!
+> *(Visit us at our stand in Hall 3!)*
+
+---
+
+**der Aussteller** (pl. die Aussteller) — *exhibitor* — (female: die Ausstellerin, pl. -innen)
+- A company that presents something at a trade fair · Verb: *ausstellen*
+
+> Dieses Jahr gibt es über 500 Aussteller auf der Messe.
+> *(This year there are over 500 exhibitors at the fair.)*
+
+---
+
+**der Bekanntheitsgrad** (kein Plural) — *level of awareness / how well-known something is*
+- *den Bekanntheitsgrad steigern / erhöhen* = to become better known
+
+> Durch die Messe wollen wir unseren Bekanntheitsgrad steigern.
+> *(We want to become better known through the trade fair.)*
+
+---
+
+**der Bildungsträger** (pl. die Bildungsträger) — *education provider*
+- Institutions that teach and pass on knowledge: language schools, VHS, training centres
+
+> Der Deutschkurs wird von einem privaten Bildungsträger angeboten.
+> *(The German course is offered by a private education provider.)*
+
+---
+
+**der Azubi** (pl. die Azubis) — *trainee / apprentice* — (female: die Azubine, colloquial)
+- Short for *der / die Auszubildende* = *der Lehrling* · someone doing an *Ausbildung / Lehre*
+
+> Unser Azubi begleitet mich morgen zur Messe.
+> *(Our trainee is coming with me to the trade fair tomorrow.)*
+
+---
+
+#### Verbs
+
+**beanstanden** — *to complain about / to object to*
+- Perfekt: **hat beanstandet** · inseparable · *etwas beanstanden* = *sich über etwas beschweren, etwas reklamieren* (formal)
+- *die Beanstandung* = complaint
+
+> Der Kunde hat die Qualität der Ware beanstandet.
+> *(The customer complained about the quality of the goods.)*
+
+---
+
+**reklamieren** — *to complain about (a product) / to return (a faulty product)*
+- Perfekt: **hat reklamiert** · *die Reklamation* = complaint · ⚠️ not *die Reklame* (= advert)
+
+> Ich möchte diesen Wasserkocher reklamieren, er funktioniert nicht.
+> *(I'd like to return this kettle, it doesn't work.)*
+
+---
+
+**beauftragen** — *to commission / to hire (someone to do something)*
+- Perfekt: **hat beauftragt** · inseparable · *jemanden mit + Dat. beauftragen* = *jemandem einen Auftrag erteilen*
+
+> Wir haben ein externes Reinigungsunternehmen mit der Reinigung der Büros beauftragt.
+> *(We have hired an external cleaning company to clean the offices.)*
+
+---
+
+**bedauern** — *to regret / to be sorry*
+- Perfekt: **hat bedauert** · = *es tut uns leid* (formal) · *Wir bedauern sehr, dass …*
+
+> Wir bedauern sehr, dass Sie mit unserem Service nicht zufrieden waren.
+> *(We very much regret that you were not satisfied with our service.)*
+
+---
+
+**sich (Dat.) Luft machen** — *to vent (one's anger)*
+- Perfekt: **hat sich Luft gemacht** · = *seinen Ärger ausdrücken / äußern*
+
+> In seiner E-Mail hat sich der Kunde richtig Luft gemacht.
+> *(The customer really vented his anger in his email.)*
+
+---
+
+**entstehen** — *to arise / to be caused / to develop*
+- Perfekt: **ist entstanden** · inseparable · = *etwas entwickelt sich, etwas passiert*
+- *Kosten / Schäden / Probleme entstehen*
+
+> Für die Reparatur entstehen Ihnen keine Kosten.
+> *(The repair won't cost you anything.)*
+
+---
+
+**führen zu + Dat.** — *to lead to / to result in*
+- Perfekt: **hat geführt** · = *kommen zu* (*es kam zu …*) · *Das führte zu einer Verzögerung.*
+
+> Die neue Software führte zu vielen Fehlern.
+> *(The new software led to many errors.)*
+
+---
+
+**eintreffen** — *to arrive*
+- Perfekt: **ist eingetroffen** · separable · *trifft ein* · = *ankommen* (formal, letters)
+
+> Inzwischen sind die Maschinen bei uns eingetroffen.
+> *(The machines have now arrived at our premises.)*
+
+---
+
+**verschwinden** — *to disappear*
+- Perfekt: **ist verschwunden** · verschwand · = *etwas ist weg, verloren gegangen*
+
+> Mein Paket ist auf dem Weg spurlos verschwunden.
+> *(My parcel disappeared without a trace on the way.)*
+
+---
+
+**netzwerken** — *to network*
+- Perfekt: **hat genetzwerkt** · = *Kontakte knüpfen* · *das Netzwerk*
+
+> Auf Messen kann man gut netzwerken.
+> *(Trade fairs are good places to network.)*
+
+---
+
+**pflegen** — *to maintain / to look after*
+- Perfekt: **hat gepflegt** · *Kontakte pflegen* = to keep in touch (vs. *Kontakte knüpfen* = to make new ones)
+- ② to care for: *einen kranken Menschen pflegen* · *die Pflege*
+
+> Es ist wichtig, Kontakte zu Kunden regelmäßig zu pflegen.
+> *(It's important to keep in regular contact with customers.)*
+
+---
+
+**begleiten** — *to accompany*
+- Perfekt: **hat begleitet** · = *mit jemandem kommen / gehen* · *die Begleitung*
+
+> Kannst du mich morgen zum Arzt begleiten?
+> *(Can you come with me to the doctor tomorrow?)*
+
+---
+
+**zerreißen** — *to tear (up)*
+- Perfekt: **hat zerrissen** · zerriss · *zer-* = destroy · *ein Blatt Papier zerreißen*
+
+> Er hat den Brief wütend zerrissen.
+> *(He angrily tore up the letter.)*
+
+---
+
+**zerbrechen** — *to break (into pieces)*
+- Perfekt: **hat zerbrochen** (transitive) / **ist zerbrochen** (by itself) · zerbrach
+- ⚠️ *verbrechen* is a different word (*das Verbrechen* = crime)
+
+> Ich habe das Glas zerbrochen. / Das Glas ist zerbrochen.
+> *(I broke the glass. / The glass broke.)*
+
+---
+
+**zerkratzen** — *to scratch (damage)*
+- Perfekt: **hat zerkratzt** · e.g. metal, a car, a screen · Noun: *der Kratzer*
+
+> Jemand hat mein Auto zerkratzt.
+> *(Someone has scratched my car.)*
+
+---
+
+**versalzen** — *to oversalt*
+- Perfekt: **hat versalzen** (also *versalzt*) · *ver-* = do wrongly · *Die Suppe ist versalzen.*
+
+> Der Koch hat die Suppe versalzen.
+> *(The cook put too much salt in the soup.)*
+
+---
+
+**sich verfahren** — *to get lost (driving)*
+- Perfekt: **hat sich verfahren** · *ver-* = wrongly · on foot: *sich verlaufen*
+
+> Ohne Navi habe ich mich in der Stadt verfahren.
+> *(Without satnav I got lost in the city.)*
+
+---
+
+**sich versprechen** — *to misspeak / to make a slip of the tongue*
+- Perfekt: **hat sich versprochen** · ⚠️ without *sich*: *versprechen* = to promise
+
+> Entschuldigung, ich habe mich versprochen – ich meinte Dienstag.
+> *(Sorry, I misspoke – I meant Tuesday.)*
+
+---
+
+**sich vertippen** — *to make a typo*
+- Perfekt: **hat sich vertippt** · *tippen* = to type
+
+> Ich habe mich bei der E-Mail-Adresse vertippt.
+> *(I made a typo in the email address.)*
+
+---
+
+**verschütten** — *to spill*
+- Perfekt: **hat verschüttet** · *Kaffee / Wasser verschütten*
+
+> Ich habe Kaffee auf die Tastatur verschüttet.
+> *(I spilled coffee on the keyboard.)*
+
+---
+
+**verschönern** — *to make more beautiful*
+- Perfekt: **hat verschönert** · *ver-* + adjective (*schöner*) = make something *schöner*
+
+> Mit ein paar Pflanzen kann man das Büro verschönern.
+> *(You can brighten up the office with a few plants.)*
+
+---
+
+**vergrößern** — *to enlarge / to expand*
+- Perfekt: **hat vergrößert** · = *größer machen* · Opposite: *verkleinern*
+
+> Die Firma will ihr Lager vergrößern.
+> *(The company wants to expand its warehouse.)*
+
+---
+
+**verschlimmern** — *to make worse*
+- Perfekt: **hat verschlimmert** · = *schlimmer machen* · *sich verschlimmern* = to get worse · Opposite: *verbessern*
+
+> Die neue Software hat das Problem nur verschlimmert.
+> *(The new software only made the problem worse.)*
+
+---
+
+**verstärken** — *to strengthen / to reinforce*
+- Perfekt: **hat verstärkt** · = *stärker machen* · *das Team verstärken*
+
+> Wir verstärken unser Team mit zwei neuen Azubis.
+> *(We're strengthening our team with two new trainees.)*
+
+---
+
+#### Adjectives & Adverbs
+
+**einwandfrei** — *flawless / in perfect condition*
+- = *ohne Fehler, ohne Mängel* · ≈ *tadellos* · *in einwandfreiem Zustand*
+
+> Die Ware war bei der Lieferung in einwandfreiem Zustand.
+> *(The goods were in perfect condition on delivery.)*
+
+---
+
+**tadellos** — *impeccable / faultless*
+- = *einwandfrei* · *der Tadel* = criticism → *tadellos* = nothing to criticise
+
+> Der Service im Hotel war tadellos.
+> *(The service at the hotel was impeccable.)*
+
+---
+
+**mittlerweile** — *meanwhile / by now*
+- = *inzwischen, in der Zwischenzeit* · Also in the B1 notes.
+
+> Mittlerweile sind die Maschinen bei uns eingetroffen.
+> *(The machines have arrived at our premises by now.)*
+
+---
+
+#### Phrases
+
+**Fuß fassen** — *to gain a foothold / to settle in*
+- Perfekt: **hat Fuß gefasst** · = *sich etablieren, seinen festen Platz finden*
+
+> Die Firma möchte auf dem deutschen Markt Fuß fassen.
+> *(The company wants to gain a foothold in the German market.)*
+
+---
+
+**der rote Faden** — *the common thread*
+- In a text: stay on topic, arguments easy to follow · important for TELC Schreiben
+
+> Ein guter Brief hat einen roten Faden.
+> *(A good letter has a clear common thread.)*
+
+---

@@ -101,6 +101,15 @@ export default function Vocabulary() {
             <option value="az">A–Z</option>
           </select>
           <span className="text-sm text-gray-500 ml-auto whitespace-nowrap">{filtered.length} words</span>
+          {/* Flashcards with exactly the words the filter shows */}
+          {filtered.length > 0 && filtered.length < cards.length && (
+            <Link
+              to={`/vocabulary/review?${filterParams(search, typeFilter, lessonFilter)}`}
+              className="bg-indigo-600 text-white text-sm font-semibold px-4 py-2 rounded-xl hover:bg-indigo-700 active:scale-95 transition-all whitespace-nowrap"
+            >
+              Flashcards ({filtered.length}) →
+            </Link>
+          )}
         </div>
       </div>
 
@@ -211,6 +220,14 @@ function WordTable({ cards, expanded, setExpanded }) {
       </table>
     </div>
   )
+}
+
+function filterParams(search, type, lesson) {
+  const p = new URLSearchParams()
+  if (search) p.set('q', search)
+  if (type !== 'all') p.set('type', type)
+  if (lesson !== 'all') p.set('class', lesson)
+  return p.toString()
 }
 
 function formatDate(d) {

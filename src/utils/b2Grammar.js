@@ -75,6 +75,18 @@ export const B2_TOPICS = [
     sessionKey: 'b2_nomenverb',
   },
   {
+    id: 'vorsilben',
+    title: 'Vorsilben ver- & zer-',
+    subtitle: 'sich verspäten · vergrößern · zerreißen · zerbrechen',
+    sessionKey: 'b2_vorsilben',
+  },
+  {
+    id: 'praepverben',
+    title: 'Verben mit Präpositionen',
+    subtitle: 'Kasus · worauf / auf wen · daran, darauf … (Pronominaladverbien)',
+    sessionKey: 'b2_praepverben',
+  },
+  {
     id: 'verben',
     title: 'Unregelmäßige Verben',
     subtitle: 'Nach Vokalwechsel gruppiert (ei – ie – ie …)',

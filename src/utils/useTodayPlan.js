@@ -5,6 +5,7 @@ import { useReviewStats } from './useReviewStats'
 import { useGrammarToday } from './useGrammarToday'
 import { THEMES, groupTopics } from './grammarThemes'
 import { B2_TOPICS } from './b2Grammar'
+import { useVerbPrepStats, VERB_PREP_SESSION, MAX_SESSION } from './useVerbPrepStats'
 
 // Today's checklist on Home, and "Up next" after finishing a task.
 // Each level has its own plan. Grammar of the Day and the drill rotate by day number.
@@ -14,6 +15,7 @@ export function useTodayPlan() {
   const { cards, grammarTopics, loading } = useNotes()
   const review = useReviewStats(user, cards, level)
   const { sessionDone, topicDone } = useGrammarToday(user)
+  const verbPrep = useVerbPrepStats(user)
 
   const day = Math.floor(Date.now() / 86400000)
   const ready = Math.min(review.stats.due + review.stats.new, 20)
@@ -34,6 +36,16 @@ export function useTodayPlan() {
     tasks = [
       flashcards,
       { key: 'drill', title: 'Grammar of the Day', detail: grammar.title, to: grammar.to, done: sessionDone(grammar.sessionKey) },
+      // Verben mit Präpositionen: spaced repetition, every day until all 64 are learned
+      {
+        key: 'verbprep',
+        title: 'Verben + Präpositionen',
+        detail: verbPrep.due + verbPrep.new
+          ? `${Math.min(verbPrep.due + verbPrep.new, MAX_SESSION)} fällig · ${verbPrep.learned}/${verbPrep.total} gelernt`
+          : `alles wiederholt · ${verbPrep.mastered}/${verbPrep.total} sicher`,
+        to: '/grammar/b2/praepverben#trainer',
+        done: sessionDone(VERB_PREP_SESSION) || (!verbPrep.loading && verbPrep.due + verbPrep.new === 0),
+      },
       grammar.id !== 'verben' && {
         key: 'verben', title: 'Unregelmäßige Verben', detail: '20 forms', to: verbs.to, done: sessionDone(verbs.sessionKey),
       },

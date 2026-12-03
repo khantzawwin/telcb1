@@ -16,6 +16,8 @@ const RATINGS = [
   { value: 3, label: 'Easy',   sublabel: 'Perfect',   bg: 'bg-indigo-600', active: 'active:bg-indigo-700' },
 ]
 
+const TYPE_NAMES = { noun: 'Nouns', verb: 'Verbs', adjective: 'Adjectives', phrase: 'Phrases', other: 'Other' }
+
 const TTS_SUPPORTED = typeof window !== 'undefined' && 'speechSynthesis' in window
 
 function cancelSpeech() {
@@ -38,6 +40,24 @@ export default function Flashcards() {
   // ?anyway=1 (from "Review anyway") skips the already-done screen
   const [searchParams] = useSearchParams()
   const anyway = searchParams.get('anyway') === '1'
+  // ?q= / ?type= / ?class= (from the Vocab filter) practises only the filtered words.
+  // Ratings still update SRS progress, but the daily morning/evening review stays open.
+  const q = (searchParams.get('q') || '').toLowerCase()
+  const typeParam = searchParams.get('type')
+  const classParam = searchParams.get('class')
+  const filterKey = `${q}|${typeParam}|${classParam}`
+  const isFiltered = !!(q || typeParam || classParam)
+  const classCards = isFiltered
+    ? cards.filter(c =>
+        (!q || c.word.toLowerCase().includes(q) || c.translation.toLowerCase().includes(q)) &&
+        (!typeParam || c.type === typeParam) &&
+        (!classParam || c.lesson === Number(classParam)))
+    : null
+  const classTitle = [
+    classParam && classCards?.[0]?.lessonTitle,
+    typeParam && TYPE_NAMES[typeParam],
+    q && `„${searchParams.get('q')}“`,
+  ].filter(Boolean).join(' · ')
 
   const slot = getSessionSlot()
   // Each level has its own morning/evening review (B2: b2_morning, b2_evening)
@@ -47,7 +67,7 @@ export default function Flashcards() {
   useEffect(() => {
     if (!user || !cards.length) return
     init()
-  }, [user, cards, level])
+  }, [user, cards, level, filterKey])
 
   const init = async () => {
     try {
@@ -61,10 +81,24 @@ export default function Flashcards() {
       setProgressMap(pMap)
       setSessionDone(done)
       // Start straight away — no separate start screen
-      setSession(!done || anyway ? pickCards(pMap) : null)
+      setSession(classCards || !done || anyway ? pickCards(pMap) : null)
+      setCardIndex(0)
+      setFlipped(false)
+      setResults([])
+      setSessionComplete(false)
     } finally {
       setLoadingSession(false)
     }
+  }
+
+  // Filter mode: practise only the cards rated Again/Hard
+  const restartWith = (list) => {
+    cancelSpeech()
+    setSession([...list].sort(() => Math.random() - 0.5))
+    setCardIndex(0)
+    setFlipped(false)
+    setResults([])
+    setSessionComplete(false)
   }
 
   const startSession = () => {
@@ -78,6 +112,8 @@ export default function Flashcards() {
 
   // Due + new cards first; when nothing is due (small deck), review a random 20
   const pickCards = (pMap) => {
+    // Filter mode: every filtered word, shuffled
+    if (classCards) return [...classCards].sort(() => Math.random() - 0.5)
     const selected = selectSessionCards(cards, pMap, 20)
     return selected.length ? selected : [...cards].sort(() => Math.random() - 0.5).slice(0, 20)
   }
@@ -96,6 +132,10 @@ export default function Flashcards() {
     await setDoc(doc(db, 'users', user.uid, 'meta', 'cardProgress'), newMap, { merge: true })
 
     if (cardIndex + 1 >= session.length) {
+      if (classCards) {
+        setSessionComplete(true)
+        return
+      }
       const correct = newResults.filter(r => r.rating >= 2).length
       await setDoc(doc(db, 'users', user.uid, 'sessions', todayKey), {
         [slotKey]: { completed: true, cardsReviewed: session.length, correct, completedAt: new Date().toISOString() }
@@ -113,6 +153,29 @@ export default function Flashcards() {
       <div className="flex items-center justify-center h-64">
         <div className="w-6 h-6 border-2 border-indigo-500 border-t-transparent rounded-full animate-spin" />
       </div>
+    )
+  }
+
+  if (classCards && !classCards.length) {
+    return (
+      <div className="max-w-sm mx-auto px-6 py-16 text-center">
+        <p className="text-gray-500 text-base mb-2">No words match this filter in {level}.</p>
+        <BackToVocab />
+      </div>
+    )
+  }
+
+  if (sessionComplete && classCards) {
+    const missed = results.filter(r => r.rating < 2).map(r => session.find(c => c.id === r.cardId)).filter(Boolean)
+    return (
+      <ClassCompletionScreen
+        title={classTitle}
+        total={session.length}
+        correct={session.length - missed.length}
+        deckSize={classCards.length}
+        onRestart={startSession}
+        onMissed={missed.length ? () => restartWith(missed) : null}
+      />
     )
   }
 
@@ -144,6 +207,9 @@ export default function Flashcards() {
       {/* Progress */}
       <div className="flex items-center gap-3 mb-3 flex-shrink-0">
         <span className="text-xs font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full">{level}</span>
+        {classCards && (
+          <span className="text-xs font-semibold text-gray-600 truncate max-w-[40%]" title={classTitle}>{classTitle}</span>
+        )}
         <div className="flex-1 bg-gray-200 rounded-full h-2">
           <div
             className="bg-indigo-500 h-2 rounded-full transition-all duration-300"
@@ -349,6 +415,35 @@ function CompletionScreen({ total, correct, slot }) {
           {slot === 'morning' ? 'Evening session available after 14:00.' : 'See you tomorrow!'}
         </p>
         <UpNext current="flashcards" className="mt-6" />
+        <BackToVocab />
+      </div>
+    </div>
+  )
+}
+
+function ClassCompletionScreen({ title, total, correct, deckSize, onRestart, onMissed }) {
+  const missed = total - correct
+  return (
+    <div className="flex items-center justify-center min-h-[calc(100vh-56px)] md:min-h-screen px-6">
+      <div className="bg-white rounded-3xl shadow-sm p-10 text-center max-w-sm w-full">
+        <ResultIcon tone={missed === 0 ? 'perfect' : correct / total >= 0.7 ? 'good' : 'study'} size="lg" />
+        <h2 className="text-2xl font-bold text-gray-900 mb-1">Done!</h2>
+        <p className="text-sm text-indigo-600 font-medium mb-2">{title}</p>
+        <p className="text-gray-500 mb-8 text-base">{correct} of {total} cards correct</p>
+        {onMissed && (
+          <button
+            onClick={onMissed}
+            className="w-full bg-indigo-600 text-white font-semibold py-4 rounded-2xl text-base active:bg-indigo-700 transition-colors mb-3"
+          >
+            Practise the {missed} I missed
+          </button>
+        )}
+        <button
+          onClick={onRestart}
+          className="w-full border-2 border-gray-200 text-gray-600 font-semibold py-4 rounded-2xl text-base hover:border-indigo-300 hover:text-indigo-600 active:scale-[0.98] transition-all"
+        >
+          All {deckSize} again
+        </button>
         <BackToVocab />
       </div>
     </div>
