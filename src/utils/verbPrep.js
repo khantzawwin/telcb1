@@ -36,7 +36,7 @@ export const PREP_GROUPS = [
   { prep: 'für', kasus: 'Akk', hook: 'für + Sache / Zweck', verbs: [
     { verb: 'sich bedanken', en: 'to say thank you for (a thing)', de: 'Ich bedanke mich [für die] schnelle Antwort.', deEn: 'Thank you for the quick reply.', avoid: ['bei'] },
     { verb: 'sich interessieren', en: 'to be interested in', de: 'Ich interessiere mich [für] Politik.', deEn: "I'm interested in politics." },
-    { verb: 'sorgen', en: 'to take care of / to provide', de: 'Die Eltern sorgen [für ihre] Kinder.', deEn: 'The parents take care of their children.' },
+    { verb: 'sorgen', en: 'to take care of / to provide', de: 'Die Eltern sorgen [für ihre] Kinder.', deEn: 'The parents take care of their children.', avoid: ['um'] },
     { verb: 'sprechen', en: 'to speak in favour of', de: 'Die guten Noten sprechen [für ihn].', deEn: 'The good marks speak in his favour.', avoid: ['über', 'mit', 'von', 'gegen'] },
   ]},
   { prep: 'gegen', kasus: 'Akk', hook: 'Widerstand: dagegen sein', verbs: [
@@ -101,22 +101,68 @@ export const PREP_GROUPS = [
   ]},
 ]
 
+// Same verb, other preposition → other meaning (also in the daily trainer)
+export const AUSNAHMEN = [
+  {
+    title: 'sich freuen',
+    pairs: [
+      { verb: 'sich freuen', prep: 'auf', kasus: 'Akk', en: 'to look forward to', when: 'Zukunft – es kommt noch', de: 'Ich freue mich [auf das] Wochenende.', deEn: "I'm looking forward to the weekend." },
+      { verb: 'sich freuen', prep: 'über', kasus: 'Akk', en: 'to be happy about', when: 'Gegenwart / Vergangenheit – es ist schon da', de: 'Ich freue mich [über dein] Geschenk.', deEn: "I'm happy about your present." },
+    ],
+    tip: 'Merke: auf = vorwärts (Zukunft), über = schon da. Briefende: Ich freue mich auf Ihre Antwort.',
+  },
+  {
+    title: 'sorgen / sich sorgen',
+    pairs: [
+      { verb: 'sorgen', prep: 'für', kasus: 'Akk', en: 'to take care of / to provide', when: 'aktiv etwas tun (ohne sich)', de: 'Die Eltern sorgen [für ihre] Kinder.', deEn: 'The parents take care of their children.' },
+      { verb: 'sich sorgen', prep: 'um', kasus: 'Akk', en: 'to worry about', when: 'Angst haben (mit sich)', de: 'Ich sorge mich [um meine] Mutter, sie ist krank.', deEn: "I'm worried about my mother, she's ill." },
+    ],
+    tip: 'ohne sich = handeln (für), mit sich = Angst (um). = sich Sorgen machen um + Akk.',
+  },
+  {
+    title: 'denken / nachdenken',
+    pairs: [
+      { verb: 'denken', prep: 'an', kasus: 'Akk', en: 'to think of / to remember', when: 'im Kopf haben, nicht vergessen', de: 'Denk [an den] Termin morgen!', deEn: "Don't forget tomorrow's appointment!" },
+      { verb: 'nachdenken', prep: 'über', kasus: 'Akk', en: 'to think about / reflect on', when: 'lange und genau überlegen', de: 'Ich muss [über das] Angebot nachdenken.', deEn: 'I need to think about the offer.' },
+    ],
+    tip: 'denken an = kurz im Kopf (Ich denke an dich). nachdenken über = gründlich überlegen. ⚠️ nachdenken ist trennbar: Ich denke darüber nach.',
+  },
+  {
+    title: 'Person (bei) oder Sache (für / über)?',
+    pairs: [
+      { verb: 'sich bedanken', prep: 'bei', kasus: 'Dat', en: 'to thank (a person)', when: 'Person', de: 'Ich bedanke mich [bei Ihnen] …', deEn: 'I thank you …' },
+      { verb: 'sich bedanken', prep: 'für', kasus: 'Akk', en: 'to say thank you for (a thing)', when: 'Sache', de: '… [für die] Hilfe.', deEn: '… for the help.' },
+      { verb: 'sich beschweren', prep: 'über', kasus: 'Akk', en: 'to complain about', when: 'Sache', de: 'Ich beschwere mich beim Chef [über den] Lärm.', deEn: "I'm complaining to the boss about the noise." },
+      { verb: 'sich entschuldigen', prep: 'für', kasus: 'Akk', en: 'to apologise for', when: 'Sache', de: 'Ich entschuldige mich bei dir [für die] Verspätung.', deEn: 'I apologise to you for being late.' },
+    ],
+    tip: 'Oft beides in einem Satz: bei + Person, für/über + Sache.',
+  },
+]
+
 const TWO_WAY = ['an', 'auf', 'in']
 const FIXED = { bei: 'Dat', mit: 'Dat', nach: 'Dat', von: 'Dat', vor: 'Dat', zu: 'Dat', für: 'Akk', gegen: 'Akk', um: 'Akk', über: 'Akk' }
 const ALL_PREPS = [...TWO_WAY, ...Object.keys(FIXED)]
 
 export const label = (prep, kasus) => `${prep} + ${kasus === 'Akk' ? 'Akk.' : 'Dat.'}`
 
+const makeId = (verb, prep, kasus) => `${verb}_${prep}_${kasus}`.replace(/[^a-zäöüß]/gi, '_').toLowerCase()
+
 // Flat list: one item per verb + preposition (sich freuen auf / über are two items)
-export const VERB_PREPS = PREP_GROUPS.flatMap(g =>
-  g.verbs.map(v => ({
-    ...v,
-    prep: g.prep,
-    kasus: g.kasus,
-    answer: label(g.prep, g.kasus),
-    id: `${v.verb}_${g.prep}_${g.kasus}`.replace(/[^a-zäöüß]/gi, '_').toLowerCase(),
-  }))
+// group / pos: box number and place in the box, used to mix new verbs across boxes
+const WORKSHEET = PREP_GROUPS.flatMap((g, gi) =>
+  g.verbs.map((v, pos) => ({ ...v, prep: g.prep, kasus: g.kasus, group: gi, pos, answer: label(g.prep, g.kasus), id: makeId(v.verb, g.prep, g.kasus) }))
 )
+// New pairs from the Ausnahmen (sich sorgen um, nachdenken über, sich beschweren über, sich entschuldigen für)
+const EXTRA_AVOID = { 'sich beschweren': ['bei'], 'sich entschuldigen': ['bei'] }
+const EXTRAS = AUSNAHMEN.flatMap(a => a.pairs)
+  .filter(p => !WORKSHEET.some(w => w.id === makeId(p.verb, p.prep, p.kasus)))
+  .map((p, i) => ({ ...p, avoid: EXTRA_AVOID[p.verb], group: PREP_GROUPS.length + i, pos: 1, answer: label(p.prep, p.kasus), id: makeId(p.verb, p.prep, p.kasus) }))
+
+export const VERB_PREPS = [...WORKSHEET, ...EXTRAS]
+
+// Order for introducing new verbs: 1st verb of every box, then 2nd of every box …
+// so one day's new verbs come from different boxes (not 8 × "an").
+export const NEW_ORDER = [...VERB_PREPS].sort((a, b) => a.pos - b.pos || a.group - b.group)
 
 function shuffle(arr) {
   const a = [...arr]
@@ -127,17 +173,11 @@ function shuffle(arr) {
   return a
 }
 
-// 4 options: the answer, the same preposition with the other case (an/auf/in), and random others.
+// Step 1 options: 4 single prepositions (the answer + 3 others), no case shown,
+// so nothing gives the answer away. Step 2 asks Akk. or Dat. separately.
 // Prepositions that are also correct with this verb are never offered as wrong answers.
 export function optionsFor(item) {
   const banned = new Set([item.prep, ...(item.avoid || [])])
-  const opts = [item.answer]
-  if (TWO_WAY.includes(item.prep)) opts.push(label(item.prep, item.kasus === 'Akk' ? 'Dat' : 'Akk'))
-  for (const p of shuffle(ALL_PREPS)) {
-    if (opts.length >= 4) break
-    if (banned.has(p)) continue
-    const k = FIXED[p] || (Math.random() < 0.5 ? 'Akk' : 'Dat')
-    opts.push(label(p, k))
-  }
-  return shuffle(opts)
+  const others = shuffle(ALL_PREPS.filter(p => !banned.has(p))).slice(0, 3)
+  return shuffle([item.prep, ...others])
 }

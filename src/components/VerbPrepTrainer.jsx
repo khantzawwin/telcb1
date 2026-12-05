@@ -3,9 +3,17 @@ import { doc, getDoc, setDoc } from 'firebase/firestore'
 import { db } from '../firebase'
 import { useAuth } from '../contexts/AuthContext'
 import { calculateNextReview, isDueForReview, getTodayKey } from '../utils/srs'
-import { VERB_PREPS, optionsFor } from '../utils/verbPrep'
+import { VERB_PREPS, NEW_ORDER, optionsFor } from '../utils/verbPrep'
 import { countStats, VERB_PREP_DOC, VERB_PREP_SESSION, NEW_PER_DAY, MAX_SESSION } from '../utils/useVerbPrepStats'
 import UpNext from './UpNext'
+
+function pickStyle(opt, picked, answer, locked) {
+  if (!locked) return 'bg-gray-50 text-gray-700 border border-gray-200 hover:bg-gray-100'
+  if (opt === answer && picked === answer) return 'bg-green-50 text-green-700 border border-green-300 font-semibold'
+  if (opt === picked) return 'bg-red-50 text-red-600 border border-red-300'
+  if (opt === answer) return 'bg-green-50/50 text-green-700 border border-green-200'
+  return 'bg-gray-50 text-gray-400 border border-gray-100'
+}
 
 // Daily spaced-repetition trainer for Verben mit Präpositionen.
 // Due pairs first, then up to NEW_PER_DAY new ones (in worksheet order, group by group).
@@ -24,7 +32,7 @@ function shuffle(arr) {
 function pickSession(progress) {
   const due = VERB_PREPS.filter(v => progress[v.id] && isDueForReview(progress[v.id]))
     .sort((a, b) => progress[a.id].nextReview.localeCompare(progress[b.id].nextReview))
-  const fresh = VERB_PREPS.filter(v => !progress[v.id]).slice(0, NEW_PER_DAY)
+  const fresh = NEW_ORDER.filter(v => !progress[v.id]).slice(0, NEW_PER_DAY)
   return shuffle([...due.slice(0, MAX_SESSION - fresh.length), ...fresh]).map(withOptions)
 }
 
@@ -35,7 +43,8 @@ export default function VerbPrepTrainer() {
   const [progress, setProgress] = useState(null)
   const [queue, setQueue] = useState([])
   const [index, setIndex] = useState(0)
-  const [selected, setSelected] = useState(null)
+  const [prepPick, setPrepPick] = useState(null) // step 1
+  const [casePick, setCasePick] = useState(null) // step 2
   const [rated, setRated] = useState({}) // id → first answer correct?
   const [started, setStarted] = useState(false)
   const [done, setDone] = useState(false)
@@ -52,7 +61,7 @@ export default function VerbPrepTrainer() {
   const stats = countStats(progress)
   const start = (extra = false) => {
     const q = extra ? shuffle(VERB_PREPS.filter(v => progress[v.id])).slice(0, 12).map(withOptions) : pickSession(progress)
-    setQueue(q); setIndex(0); setSelected(null); setRated({}); setDone(false); setStarted(true)
+    setQueue(q); setIndex(0); setPrepPick(null); setCasePick(null); setRated({}); setDone(false); setStarted(true)
   }
 
   if (!started) {
@@ -99,14 +108,23 @@ export default function VerbPrepTrainer() {
   }
 
   const item = queue[index]
-  const answered = selected !== null
-  const correct = selected === item.answer
+  const prepWrong = prepPick !== null && prepPick !== item.prep
+  const answered = prepWrong || casePick !== null
+  const correct = answered && !prepWrong && casePick === item.kasus
   const isRepeat = item.id in rated
 
-  const choose = async (opt) => {
-    if (answered) return
-    setSelected(opt)
-    const ok = opt === item.answer
+  const choosePrep = (p) => {
+    if (prepPick !== null) return
+    setPrepPick(p)
+    if (p !== item.prep) finish(false)
+  }
+  const chooseCase = (k) => {
+    if (casePick !== null) return
+    setCasePick(k)
+    finish(k === item.kasus)
+  }
+
+  const finish = (ok) => {
     if (!isRepeat) {
       setRated(r => ({ ...r, [item.id]: ok }))
       const next = calculateNextReview(progress[item.id] || {}, ok ? 2 : 0)
@@ -122,7 +140,7 @@ export default function VerbPrepTrainer() {
       setDone(true)
       setDoc(doc(db, 'users', user.uid, 'sessions', getTodayKey()),
         { [VERB_PREP_SESSION]: { completed: true, completedAt: new Date().toISOString() } }, { merge: true }).catch(() => {})
-    } else { setIndex(i => i + 1); setSelected(null) }
+    } else { setIndex(i => i + 1); setPrepPick(null); setCasePick(null) }
   }
 
   return (
@@ -139,21 +157,29 @@ export default function VerbPrepTrainer() {
         <p className="text-sm text-gray-500 mb-1">{item.en}</p>
         <p className="text-3xl font-bold text-gray-900 mb-6">{item.verb} <span className="text-gray-300">___</span></p>
 
-        <div className="grid grid-cols-2 gap-3 mb-5">
-          {item.options.map(opt => {
-            let style = 'bg-gray-50 text-gray-700 border border-gray-200 hover:bg-gray-100'
-            if (answered) {
-              if (opt === item.answer) style = 'bg-green-50 text-green-700 border border-green-300 font-semibold'
-              else if (opt === selected) style = 'bg-red-50 text-red-600 border border-red-300'
-              else style = 'bg-gray-50 text-gray-400 border border-gray-100'
-            }
-            return (
-              <button key={opt} onClick={() => choose(opt)} disabled={answered} className={`py-3 rounded-2xl text-base font-medium transition-all ${style}`}>
-                {opt}
-              </button>
-            )
-          })}
+        <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">1 · Präposition</p>
+        <div className="grid grid-cols-4 gap-2 mb-5">
+          {item.options.map(p => (
+            <button key={p} onClick={() => choosePrep(p)} disabled={prepPick !== null}
+              className={`py-3 rounded-2xl text-base font-medium transition-all ${pickStyle(p, prepPick, item.prep, prepPick !== null)}`}>
+              {p}
+            </button>
+          ))}
         </div>
+
+        {prepPick === item.prep && (
+          <>
+            <p className="text-xs font-bold uppercase tracking-widest text-gray-400 mb-2">2 · Kasus</p>
+            <div className="grid grid-cols-2 gap-3 mb-5">
+              {[['Akk', 'Akkusativ'], ['Dat', 'Dativ']].map(([k, name]) => (
+                <button key={k} onClick={() => chooseCase(k)} disabled={casePick !== null}
+                  className={`py-3 rounded-2xl text-base font-medium transition-all ${pickStyle(k, casePick, item.kasus, casePick !== null)}`}>
+                  {item.prep} + {name}
+                </button>
+              ))}
+            </div>
+          </>
+        )}
 
         {answered && (
           <div className={`rounded-2xl p-4 mb-4 ${correct ? 'bg-green-50 border border-green-200' : 'bg-red-50 border border-red-200'}`}>
