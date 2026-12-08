@@ -16175,3 +16175,145 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 > *(A good letter has a clear common thread.)*
 
 ---
+
+
+## Klasse K47 — Gewährleistung, Umtausch & Präpositionen mit Genitiv (Warranty, Exchanges & Genitive Prepositions)
+
+### Vocabulary
+
+---
+
+#### Nouns
+
+**der Kassenbeleg** (pl. die Kassenbelege) — *receipt*
+- = *der Kassenzettel* = *der Kassenbon* = *die Quittung* · proof that you paid at the till
+- ⚠️ *die Rechnung* = invoice / bill (also counts as proof of purchase)
+- *den Kassenbeleg aufbewahren* = to keep the receipt
+
+> Ohne Kassenbeleg können wir die Ware leider nicht umtauschen.
+> *(Unfortunately, we can't exchange the goods without a receipt.)*
+
+---
+
+**die Anschaffung** (pl. die Anschaffungen) — *purchase (usually a big one)*
+- = *der Kauf* · *eine große / teure Anschaffung*
+- Verb: *sich (Dat.) etwas anschaffen* (schafft an, hat angeschafft) = to buy, to get → *Wir haben uns ein neues Sofa angeschafft.*
+
+> Vor einer großen Anschaffung vergleiche ich immer die Preise.
+> *(Before a big purchase, I always compare prices.)*
+
+---
+
+**der Aufpreis** (pl. die Aufpreise) — *extra charge / surcharge*
+- A higher price because of extra services (*aufgrund von Sonderleistungen*)
+- *gegen Aufpreis* = for an extra charge · *ohne Aufpreis* = at no extra cost
+
+> Die Expresslieferung ist gegen einen Aufpreis von 10 Euro möglich.
+> *(Express delivery is available for an extra charge of 10 euros.)*
+
+---
+
+**die Aussicht** (pl. die Aussichten) — *view*
+- = *der Blick* · *eine schöne Aussicht auf + Akk.* → *Aussicht auf die Berge*
+- ② prospect, chance: *gute Aussichten haben* · *die Aussicht auf Erfolg*
+
+> Auf dem Balkon hat man eine schöne Aussicht.
+> *(You have a lovely view from the balcony.)*
+
+---
+
+
+#### Verbs
+
+**haften für + Akk.** — *to be liable for*
+- Perfekt: **hat gehaftet** · = *(finanziell) verantwortlich sein*
+- *Eltern haften für ihre Kinder.* = Parents are liable for their children. (a common sign)
+- *die Haftung* = liability · Related (B1): *die Haftpflichtversicherung* = liability insurance
+- ⚠️ *verhaften* = to arrest (K17)
+
+> Der Verkäufer haftet zwei Jahre lang für Mängel.
+> *(The seller is liable for defects for two years.)*
+
+---
+
+**beseitigen** — *to remove / to fix (a defect)*
+- Perfekt: **hat beseitigt** (inseparable) · = *beheben* (K39), *entfernen*
+- *einen Mangel / einen Fehler / ein Problem beseitigen* · *Müll beseitigen*
+
+> Der Händler muss den Mangel innerhalb einer angemessenen Frist beseitigen.
+> *(The retailer has to fix the defect within a reasonable period.)*
+
+---
+
+**aufbewahren** — *to keep / to store*
+- Perfekt: **hat aufbewahrt** (separable) · = *behalten, nicht wegwerfen*
+- *Dokumente gut aufbewahren* · *kühl aufbewahren* = keep cool (on food labels)
+- Related: *bewahren* → *Ruhe bewahren* (K29)
+
+> Den Kassenbon sollte man mindestens zwei Jahre aufbewahren.
+> *(You should keep the receipt for at least two years.)*
+
+---
+
+**sich beteiligen an + Dat.** — *to take part in / to contribute to*
+- Perfekt: **hat sich beteiligt** (inseparable)
+- = *mitmachen*, *seinen Teil zu einer Sache beitragen*
+- *sich an den Kosten beteiligen* = to contribute to the costs · *die Beteiligung* = participation
+
+> Aus Kulanz beteiligt sich der Hersteller an den Reparaturkosten.
+> *(As a goodwill gesture, the manufacturer is contributing to the repair costs.)*
+
+---
+
+**vorschreiben** — *to require / to stipulate (rules, law)*
+- Perfekt: **hat vorgeschrieben** (separable) · er schreibt vor · schrieb vor
+- = *regeln*: you are obliged to do something (*man ist verpflichtet, etwas zu tun*)
+- *gesetzlich vorgeschrieben* = required by law · *die Vorschrift* = regulation, rule
+- *jemandem etwas vorschreiben* = to tell someone what to do → *Du kannst mir nichts vorschreiben!*
+
+> Das Gesetz schreibt eine Gewährleistung von zwei Jahren vor.
+> *(The law requires a two-year warranty.)*
+
+---
+
+**protestieren gegen + Akk.** — *to protest against*
+- Perfekt: **hat protestiert**
+- *der Protest* = protest (B1, Lektion 23) · *auf die Straße gehen* = to take to the streets
+
+> Viele Menschen protestieren gegen die Regierung, weil die Lebensmittelpreise stark steigen.
+> *(Many people are protesting against the government because food prices are rising sharply.)*
+
+---
+
+
+#### Adjectives & Adverbs
+
+**wasserfest** — *waterproof / water-resistant*
+- = *wasserdicht* · *eine wasserfeste Uhr / Jacke* · *ein wasserfester Stift* = waterproof pen
+
+> Die Uhr ist angeblich wasserfest, aber nach dem Schwimmen war sie kaputt.
+> *(The watch is supposedly waterproof, but it broke after swimming.)*
+
+---
+
+**kulant** — *accommodating / generous (to customers)*
+- = *kundenfreundlich* · *die Kulanz* = goodwill · *aus Kulanz* = as a goodwill gesture
+- A shop is *kulant* when it helps you although it doesn't have to (e.g. after the warranty)
+
+> Der Laden war sehr kulant und hat die Schuhe auch ohne Kassenbon umgetauscht.
+> *(The shop was very accommodating and exchanged the shoes even without a receipt.)*
+
+---
+
+
+#### Phrases
+
+**vom Umtausch ausgeschlossen** — *cannot be exchanged*
+- = *kann nicht umgetauscht werden* · often on signs and price tags
+- *der Umtausch* = exchange · *umtauschen* (tauscht um, hat umgetauscht) = to exchange
+- *ausschließen* (schließt aus, hat ausgeschlossen) = to exclude
+
+> Reduzierte Ware ist vom Umtausch ausgeschlossen.
+> *(Sale items cannot be exchanged.)*
+
+---

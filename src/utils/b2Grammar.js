@@ -87,6 +87,12 @@ export const B2_TOPICS = [
     sessionKey: 'b2_praepverben',
   },
   {
+    id: 'genitiv',
+    title: 'Präpositionen mit Genitiv',
+    subtitle: 'wegen · trotz · während · dank · angesichts · mangels · bezüglich …',
+    sessionKey: 'b2_genitiv',
+  },
+  {
     id: 'verben',
     title: 'Unregelmäßige Verben',
     subtitle: 'Nach Vokalwechsel gruppiert (ei – ie – ie …)',
