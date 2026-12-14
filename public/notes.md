@@ -16317,3 +16317,471 @@ Look-alike words that sound the same (or nearly) but are grammatically different
 > *(Sale items cannot be exchanged.)*
 
 ---
+
+## Klasse K49 — Mitarbeitergespräch, Verben mit Präpositionen & Zustandspassiv (Staff Appraisals, Verbs with Prepositions & the Stative Passive)
+
+### Vocabulary
+
+---
+
+#### Nouns
+
+**die Eigenheit** (pl. die Eigenheiten) — *peculiarity / quirk / characteristic*
+- = etwas Eigenes, was jemand hat · *die Eigenheiten der Menschen / einer Kultur*
+- Related: *eigen* = own · *eigenartig* = strange
+
+> Nach einem Jahr hatte sie sich an die Eigenheiten der Menschen gewöhnt.
+> *(After a year she had got used to the people's quirks.)*
+
+---
+
+**die Existenzgründung** (pl. die Existenzgründungen) — *setting up a business / start-up*
+- = *die Selbstständigkeit* · *eine Existenz gründen* = to start your own business
+- *der Existenzgründer* (pl. die Existenzgründer) — (female: die Existenzgründerin, pl. -innen) = founder
+
+> Die Stadt unterstützt Existenzgründer mit kostenloser Beratung.
+> *(The city supports business founders with free advice.)*
+
+---
+
+**der Auftragsrückgang** (pl. die Auftragsrückgänge) — *drop in orders*
+- *der Auftrag* = order · *der Rückgang* = decline · *zurückgehen* (ist zurückgegangen) = to fall
+- *ein erheblicher Auftragsrückgang* = a considerable drop in orders
+
+> Wegen des Auftragsrückgangs muss die Firma Kurzarbeit einführen.
+> *(Because of the drop in orders, the company has to introduce short-time work.)*
+
+---
+
+**die Ausrüstung** (pl. die Ausrüstungen) — *equipment / gear*
+- *die Sportausrüstung, die Skiausrüstung, die Campingausrüstung*
+- Verb: *ausrüsten* (rüstet aus, hat ausgerüstet) = to equip
+
+> Wenn man neue Ausrüstung kauft, sollte man immer den Kaufbeleg aufbewahren.
+> *(When you buy new equipment, you should always keep the receipt.)*
+
+---
+
+**die Lieferverzögerung** (pl. die Lieferverzögerungen) — *delivery delay*
+- = *die Lieferverspätung* · *sich verzögern* = to be delayed
+- Customers complain about: *verspätete Lieferungen, den schlechten Kundenservice*
+
+> Ich ärgere mich über die ständigen Lieferverzögerungen.
+> *(I'm annoyed about the constant delivery delays.)*
+
+---
+
+**die Aushilfskraft** (pl. die Aushilfskräfte) — *temporary worker / temp*
+- = *die Aushilfe* · opposite: *der Festangestellte / die Festmitarbeiter* = permanent staff
+- *aushelfen* (hilft aus, hat ausgeholfen) = to help out
+
+> Die Aushilfskräfte bekommen eine zweistündige Schulung.
+> *(The temps get a two-hour training session.)*
+
+---
+
+**das Häppchen** (pl. die Häppchen) — *canapé / small snack*
+- Small bites served at receptions, meetings, parties · *-chen* nouns are always **das**
+
+> Für die Besprechung bestellen wir Kaffee und Häppchen.
+> *(We're ordering coffee and canapés for the meeting.)*
+
+---
+
+**das Ablaufdatum** (pl. die Ablaufdaten) — *expiry date*
+- = *das Mindesthaltbarkeitsdatum (MHD)* on food · *ablaufen* (ist abgelaufen) = to expire
+
+> Wir müssen die Produkte regelmäßig nach dem Ablaufdatum kontrollieren.
+> *(We have to check the products' expiry dates regularly.)*
+
+---
+
+**die Prognose** (pl. die Prognosen) — *forecast / prediction*
+- *die Wetterprognose* = weather forecast · *eine Prognose abgeben / stellen* = to make a forecast
+
+> Laut Prognose steigen die Umsätze im nächsten Jahr.
+> *(According to the forecast, sales will rise next year.)*
+
+---
+
+**der Entwurf** (pl. die Entwürfe) — *draft / design*
+- = *die Skizze* · *einen Entwurf machen / vorlegen* · Verb: *entwerfen* (hat entworfen)
+
+> Der Grafiker hat uns einen ersten Entwurf für das Logo geschickt.
+> *(The designer sent us a first draft of the logo.)*
+
+---
+
+**die Gehaltserhöhung** (pl. die Gehaltserhöhungen) — *pay rise*
+- = mehr Geld verdienen · *um eine Gehaltserhöhung bitten* · *einer Gehaltserhöhung zustimmen*
+- *das Gehalt* (pl. die Gehälter) = salary · *erhöhen* = to raise
+
+> Im Mitarbeitergespräch hat der Chef einer Gehaltserhöhung zugestimmt.
+> *(In the appraisal meeting the boss agreed to a pay rise.)*
+
+---
+
+**die Leistung** (pl. die Leistungen) — *performance / achievement*
+- = wie man gearbeitet hat, was man alles geschafft hat · *die Arbeitsleistung*
+- ② service (*die Dienstleistung*) · ③ benefit (*Sozialleistungen*)
+
+> Ihr Chef ist mit ihrer Leistung sehr zufrieden.
+> *(Her boss is very happy with her performance.)*
+
+---
+
+**die Rückmeldung** (pl. die Rückmeldungen) — *feedback / response*
+- = *das Feedback* · *jemandem eine Rückmeldung geben*
+
+> Können Sie mir bis Freitag eine kurze Rückmeldung geben?
+> *(Could you give me some brief feedback by Friday?)*
+
+---
+
+**die Vergütung** (pl. die Vergütungen) — *pay / remuneration*
+- Formal word for pay (contracts, job ads) · *vergüten* = to pay, to reimburse
+- *Überstunden werden vergütet* = overtime is paid
+
+> Die Vergütung erfolgt nach Tarif.
+> *(Pay is according to the collective agreement.)*
+
+---
+
+**die Bereicherung** (pl. die Bereicherungen) — *enrichment / asset*
+- = der Gewinn · *eine Bereicherung für das Team sein* = to be an asset to the team
+
+> Die neue Kollegin ist eine echte Bereicherung für unser Team.
+> *(The new colleague is a real asset to our team.)*
+
+---
+
+**die Führungskraft** (pl. die Führungskräfte) — *manager / executive*
+- = *der/die Vorgesetzte, der Leiter / die Leiterin* · *die Führung* = leadership
+
+> Eine gute Führungskraft hört ihren Mitarbeitern zu.
+> *(A good manager listens to their staff.)*
+
+---
+
+**die Ausrede** (pl. die Ausreden) — *excuse (a false one)*
+- = falsche Entschuldigung · *eine Ausrede erfinden / haben* · *Keine Ausreden!*
+- ⚠️ *die Entschuldigung* = (genuine) apology / excuse
+
+> Er hat immer eine Ausrede, wenn er zu spät kommt.
+> *(He always has an excuse when he's late.)*
+
+---
+
+#### Verbs
+
+**beneiden um + Akk.** — *to envy (someone for something)*
+- Perfekt: **hat beneidet** · *jemanden um etwas beneiden* → *darum, dass …*
+- *der Neid* = envy · *neidisch auf + Akk.* = jealous of
+
+> Ich beneide Ivana darum, dass sie leckere Torten backen kann.
+> *(I envy Ivana for being able to bake delicious cakes.)*
+
+---
+
+**schwärmen für / von** — *to be crazy about (für) / to rave about (von)*
+- Perfekt: **hat geschwärmt**
+- *schwärmen für + Akk.* = to adore, be a fan of · *schwärmen von + Dat.* = to talk enthusiastically about
+
+> Ich schwärme für Geschichte. Viele Ausländer schwärmen von dem Gesundheitswesen in Deutschland.
+> *(I'm crazy about history. Many foreigners rave about the healthcare system in Germany.)*
+
+---
+
+**schimpfen über + Akk.** — *to grumble / complain about*
+- Perfekt: **hat geschimpft** · *mit jemandem schimpfen* = to tell someone off
+
+> Kirils Mutter schimpft über sein unordentliches Zimmer.
+> *(Kiril's mother complains about his messy room.)*
+
+---
+
+**verzichten auf + Akk.** — *to do without / to give up / to waive*
+- Perfekt: **hat verzichtet** · *darauf verzichten, etwas zu tun*
+- ⚠️ means giving up something you could have or are entitled to
+
+> Ich verzichte darauf, jeden Tag mit dem Auto zu fahren.
+> *(I do without driving the car every day.)*
+
+---
+
+**sich begnügen mit + Dat.** — *to make do with / to be content with*
+- Perfekt: **hat sich begnügt** · = sich zufriedengeben mit
+
+> Ich kann mich nicht mit meiner Arbeit begnügen, ich will mehr lernen.
+> *(I can't be content with my job, I want to learn more.)*
+
+---
+
+**sich sehnen nach + Dat.** — *to long for*
+- Perfekt: **hat sich gesehnt** · *die Sehnsucht* = longing
+
+> Nach dem langen Winter sehnte sie sich nach Wärme.
+> *(After the long winter she longed for warmth.)*
+
+---
+
+**warnen vor + Dat.** — *to warn about / against*
+- Perfekt: **hat gewarnt** · *jemanden vor etwas warnen* · *die Warnung* = warning
+
+> Experten warnen vor dem schnellen Umzug ins Ausland.
+> *(Experts warn against moving abroad too quickly.)*
+
+---
+
+**sich beklagen über + Akk.** — *to complain about*
+- Perfekt: **hat sich beklagt** · = sich beschweren über
+
+> Die Firma kann sich über einen Mangel an Arbeit nicht beklagen.
+> *(The company can't complain about a lack of work.)*
+
+---
+
+**sich verlassen auf + Akk.** — *to rely on*
+- Perfekt: **hat sich verlassen** (verlässt, verließ)
+- ⚠️ *verlassen* without *sich* = to leave
+
+> Der Chef kann sich auf die gut ausgebildeten Facharbeiter verlassen.
+> *(The boss can rely on the well-trained skilled workers.)*
+
+---
+
+**sich kümmern um + Akk.** — *to take care of / to look after*
+- Perfekt: **hat sich gekümmert**
+
+> Die Meisterin kümmerte sich um die Ausbildung der Lehrlinge.
+> *(The master craftswoman took care of the apprentices' training.)*
+
+---
+
+**sorgen für + Akk.** — *to care for / to provide for / to ensure*
+- Perfekt: **hat gesorgt** · *für Ruhe sorgen* = to ensure quiet
+- ⚠️ *sich Sorgen machen um* = to worry about
+
+> Sie sorgt für ihren alten Vater.
+> *(She looks after her old father.)*
+
+---
+
+**sich verlieben in + Akk.** — *to fall in love with*
+- Perfekt: **hat sich verliebt** · *verliebt sein in* = to be in love with
+
+> Sie hat sich in einen Schweden verliebt.
+> *(She fell in love with a Swede.)*
+
+---
+
+**sich gewöhnen an + Akk.** — *to get used to*
+- Perfekt: **hat sich gewöhnt** · *gewöhnt sein an* = to be used to
+- *an das deutsche Essen / das kalte Wetter / die Bürokratie / die Regeln / die deutsche Lebensweise*
+
+> Ich habe mich langsam an die Kälte gewöhnt.
+> *(I've slowly got used to the cold.)*
+
+---
+
+**sich ärgern über + Akk.** — *to be annoyed about*
+- Perfekt: **hat sich geärgert** · *darüber, dass …*
+
+> Ich ärgere mich darüber, dass die Leute in den Ämtern kein Englisch sprechen.
+> *(I'm annoyed that people at the offices don't speak English.)*
+
+---
+
+**steigern** — *to increase (something)*
+- Perfekt: **hat gesteigert** · transitive: you increase *something*
+- ⚠️ *steigen* (stieg, **ist gestiegen**) = to rise (by itself): *Die Preise steigen.*
+
+> Unser Team hat durch gute Beratung den Verkauf gesteigert.
+> *(Our team increased sales through good advice.)*
+
+---
+
+**einschätzen** — *to assess / to estimate*
+- Perfekt: **hat eingeschätzt** (schätzt ein) · *die Einschätzung* = assessment
+- = beurteilen, bewerten
+
+> Wie schätzen Sie Ihre Arbeitsleistung ein?
+> *(How would you assess your work performance?)*
+
+---
+
+**ansprechen** — *to raise (a topic) / to speak to (someone)*
+- Perfekt: **hat angesprochen** (spricht an, sprach an)
+- *ein Problem / ein Thema ansprechen* · *jemanden ansprechen* = to approach someone
+
+> Im Mitarbeitergespräch sollte man Probleme offen ansprechen.
+> *(You should raise problems openly in an appraisal meeting.)*
+
+---
+
+**verwirklichen** — *to realise / to achieve*
+- Perfekt: **hat verwirklicht** · *Ziele / einen Traum verwirklichen*
+
+> Im nächsten Jahr möchte ich meine beruflichen Ziele verwirklichen.
+> *(Next year I want to achieve my career goals.)*
+
+---
+
+**übereinstimmen mit + Dat.** — *to agree with / to match*
+- Perfekt: **hat übereingestimmt** (stimmt überein) · = gleich sein
+
+> Ihre Meinung stimmt mit meiner überein.
+> *(Her opinion matches mine.)*
+
+---
+
+**übertreffen** — *to exceed / to surpass*
+- Perfekt: **hat übertroffen** (übertrifft, übertraf) · inseparable
+- *Das hat meine Erwartungen übertroffen.* = better than expected
+
+> Ihre Leistung hat unsere Erwartungen übertroffen.
+> *(Your performance exceeded our expectations.)*
+
+---
+
+**nachgeben** — *to give in / to back down*
+- Perfekt: **hat nachgegeben** (gibt nach, gab nach)
+- = schnell die Meinung des anderen akzeptieren · ≈ *aufgeben* = to give up
+
+> Im Streit gibt er nie nach.
+> *(He never gives in during an argument.)*
+
+---
+
+#### Adjectives & Adverbs
+
+**anpassungsfähig** — *adaptable*
+- *sich anpassen an + Akk.* = to adapt to · *die Anpassungsfähigkeit* = adaptability
+
+> Wer ins Ausland zieht, muss anpassungsfähig sein.
+> *(Anyone who moves abroad has to be adaptable.)*
+
+---
+
+**erheblich** — *considerable / significant*
+- = stark, viel · *erhebliche Probleme / Kosten*
+
+> Die Kosten sind erheblich gestiegen.
+> *(The costs have risen considerably.)*
+
+---
+
+**langfristig** — *long-term*
+- *eine langfristige Lösung* · opposite: *kurzfristig* = short-term
+
+> Wir brauchen eine langfristige Lösung für die leeren Regale.
+> *(We need a long-term solution for the empty shelves.)*
+
+---
+
+**erleichtert** — *relieved*
+- = befreit von Sorgen · *die Erleichterung* = relief
+
+> Nach dem Gespräch war ich sehr erleichtert.
+> *(After the conversation I was very relieved.)*
+
+---
+
+#### Phrases
+
+**unter vier Augen** — *in private (just the two of us)*
+- = privat, nur zwei Personen
+
+> Kann ich Sie kurz unter vier Augen sprechen?
+> *(Could I speak to you privately for a moment?)*
+
+---
+
+**Kritik üben an + Dat.** — *to criticise*
+- = kritisieren · formal
+
+> Die Mitarbeiter üben Kritik an den neuen Arbeitszeiten.
+> *(The staff are criticising the new working hours.)*
+
+---
+
+**Verantwortung tragen / übernehmen für + Akk.** — *to bear / take responsibility for*
+- = verantwortlich sein für
+
+> Als Teamleiterin trägt sie die Verantwortung für zehn Mitarbeiter.
+> *(As team leader she is responsible for ten employees.)*
+
+---
+
+**sich Gedanken machen über + Akk.** — *to think about / to worry about*
+- *Ich mache mir Gedanken über meine Zukunft.*
+
+> Ich habe mir viele Gedanken über das Mitarbeitergespräch gemacht.
+> *(I've thought a lot about the appraisal meeting.)*
+
+---
+
+**Bescheid geben / sagen + Dat.** — *to let someone know*
+- *Geben Sie uns bitte wegen der Teilnehmerzahl Bescheid.* = *Teilen Sie uns bitte die Teilnehmerzahl mit.*
+
+> Gib mir bitte Bescheid, wie viele Personen kommen.
+> *(Please let me know how many people are coming.)*
+
+---
+
+### Grammar
+
+#### Verben mit Präpositionen — da- und wo-Wörter
+
+When the object of a verb + preposition is a **thing / idea**, replace it with **da(r)- + Präposition**; ask with **wo(r)- + Präposition**. For **people**, keep preposition + pronoun (*an ihn, über sie*; *an wen? über wen?*). An **r** is added if the preposition starts with a vowel.
+
+| Satz | da-Wort | Frage |
+|---|---|---|
+| Ich denke an deine Arbeit. | daran | Woran? |
+| Das beruht auf einer rechtlichen Grundlage. | darauf | Worauf? |
+| Ich habe mich für die Blumen bedankt. | dafür | Wofür? |
+| Sprichst du mit ihm über das Problem? | darüber | Worüber? |
+| Susanne hat sich über Georgs Verhalten geärgert. | darüber | Worüber? |
+| Nimmst du an dem Kurs teil? | daran | Woran? |
+| Hast du nach den Öffnungszeiten gefragt? | **danach** | Wonach? |
+
+> ⚠️ *fragen nach* → **danach**, not *daran*.
+
+**da-Wort + dass / zu-Infinitiv** — the da-word points forward to a whole clause:
+
+> Ich ärgere mich **darüber**, dass die Leute kein Englisch sprechen. · Ich verzichte **darauf**, jeden Tag Auto zu fahren.
+> *(I'm annoyed that people don't speak English. · I do without driving every day.)*
+
+---
+
+#### Vorgangspassiv vs. Zustandspassiv
+
+- **Vorgangspassiv (Prozess)** = **werden + Partizip II** → something is *being done*.
+- **Zustandspassiv (Resultat)** = **sein + Partizip II** → the action is finished; we see the *result*.
+
+| Aktiv | Vorgang (werden + P2) | Zustand (sein + P2) |
+|---|---|---|
+| Die Frau öffnet die Tür. | Die Tür **wird geöffnet**. | Die Tür **ist geöffnet**. |
+| Die Kinder bauen einen Schneemann. | Der Schneemann **wird gebaut**. | Der Schneemann **ist gebaut**. |
+| Der Kellner deckt den Tisch. | Der Tisch **wird gedeckt**. | Der Tisch **ist gedeckt**. |
+| Er hängt das Bild auf. | Das Bild **wird aufgehängt**. | Das Bild **ist aufgehängt**. |
+
+> *Test:* Is someone doing it right now? → **wird**. Is it already done? → **ist**.
+
+> Das Fenster wird gerade geöffnet. Jetzt ist es geöffnet.
+> *(The window is being opened. Now it is open.)*
+
+---
+
+#### n-Deklination: Nationalitäten auf -e
+
+Masculine nationality nouns ending in **-e** take **-n** in every case except Nominativ singular: *der Schwede, Franzose, Pole, Finne, Russe, Türke, Däne, Kroate, Slowene, Ire …*
+
+| Nom. | Akk. | Dat. | Gen. |
+|---|---|---|---|
+| der Schwede | den Schwede**n** | dem Schwede**n** | des Schwede**n** |
+
+> Sie hat sich in den Schwede**n** verliebt. Ich habe mit einem Franzose**n** gesprochen.
+> *(She fell in love with the Swede. I spoke to a Frenchman.)*
+
+---

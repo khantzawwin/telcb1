@@ -5,12 +5,12 @@ import { useNavGuard } from '../contexts/NavGuardContext'
 import { useLevel } from '../contexts/LevelContext'
 
 // Desktop sidebar + mobile bottom-nav. Vocab and Grammar stay active on their sub-pages.
-// Writing and Speaking are B1 exam practice, so they only show in B1.
+// Writing has a page per level; Speaking is B1 exam practice, so it only shows in B1.
 const NAV_ITEMS = [
   { to: '/', label: 'Home', icon: HomeIcon, end: true },
   { to: '/vocabulary', label: 'Vocab', icon: BookIcon },
   { to: '/grammar', label: 'Grammar', icon: PencilIcon },
-  { to: '/writing', label: 'Writing', icon: WriteIcon, b1Only: true },
+  { to: '/writing', label: 'Writing', icon: WriteIcon },
   { to: '/sprechen', label: 'Speaking', icon: ChatIcon, b1Only: true },
 ]
 

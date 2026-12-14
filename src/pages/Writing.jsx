@@ -1046,10 +1046,12 @@ function PracticeTab({ prompt, text, setText, wordCount, submitting, feedback, e
 
 // ─── Feedback panel ───────────────────────────────────────────────────────────
 
-function FeedbackPanel({ feedback, onReset, text }) {
+// Also used by the B2 page: passMark and the Kommunikation labels differ there.
+export function FeedbackPanel({ feedback, onReset, text, extra = null, passMark = 36, kommLabels = ['Greeting', 'Structure', 'Register', 'Connectors', 'Clarity'] }) {
   const { inhalt, kommunikation, genauigkeit, total, level, summary, musterbrief } = feedback
   const pct = Math.round((total / 45) * 100)
-  const grade = total >= 36 ? 'Passed ✓' : total >= 27 ? 'Close' : 'Not passed'
+  const close = passMark - 9
+  const grade = total >= passMark ? 'Passed ✓' : total >= close ? 'Close' : 'Not passed'
 
   return (
     <div className="space-y-5">
@@ -1060,14 +1062,14 @@ function FeedbackPanel({ feedback, onReset, text }) {
             <p className="text-5xl font-bold">{total}<span className="text-2xl text-indigo-300 font-normal"> / 45</span></p>
           </div>
           <div className="text-right">
-            <p className={`text-2xl font-bold ${total >= 36 ? 'text-green-300' : total >= 27 ? 'text-amber-300' : 'text-red-300'}`}>{grade}</p>
+            <p className={`text-2xl font-bold ${total >= passMark ? 'text-green-300' : total >= close ? 'text-amber-300' : 'text-red-300'}`}>{grade}</p>
             <p className="text-indigo-200 text-sm mt-1">Level: {level}</p>
           </div>
         </div>
         <div className="bg-indigo-500 rounded-full h-2">
           <div className="bg-white h-2 rounded-full transition-all" style={{ width: `${pct}%` }} />
         </div>
-        <p className="text-indigo-200 text-xs mt-2">{pct}% — Pass mark is 80% (36/45)</p>
+        <p className="text-indigo-200 text-xs mt-2">{pct}% — Pass mark is {Math.round((passMark / 45) * 100)}% ({passMark}/45)</p>
       </div>
 
       <div className="grid grid-cols-3 gap-3">
@@ -1099,11 +1101,11 @@ function FeedbackPanel({ feedback, onReset, text }) {
         <h3 className="text-sm font-bold text-gray-500 uppercase tracking-widest mb-4">Kommunikative Gestaltung</h3>
         <div className="grid grid-cols-2 sm:grid-cols-5 gap-3 mb-4">
           {[
-            ['Greeting', kommunikation.salutation, 3],
-            ['Structure', kommunikation.structure, 3],
-            ['Register', kommunikation.register, 3],
-            ['Connectors', kommunikation.connectors, 3],
-            ['Clarity', kommunikation.clarity, 3],
+            [kommLabels[0], kommunikation.salutation, 3],
+            [kommLabels[1], kommunikation.structure, 3],
+            [kommLabels[2], kommunikation.register, 3],
+            [kommLabels[3], kommunikation.connectors, 3],
+            [kommLabels[4], kommunikation.clarity, 3],
           ].map(([label, score, max]) => (
             <div key={label} className="text-center bg-slate-50 rounded-2xl py-3 px-2">
               <p className="text-xs text-gray-500 mb-1">{label}</p>
@@ -1144,6 +1146,8 @@ function FeedbackPanel({ feedback, onReset, text }) {
         <p className="text-sm font-bold text-green-700 mb-1">Overall Feedback</p>
         <p className="text-sm text-green-800 leading-relaxed">{summary}</p>
       </div>
+
+      {extra}
 
       {/* Model answer — how a full-mark reply could look */}
       {musterbrief && (

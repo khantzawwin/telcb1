@@ -13,6 +13,7 @@ import Flashcards from './pages/Flashcards'
 import Grammar from './pages/Grammar'
 import GrammarTopic from './pages/GrammarTopic'
 import Writing from './pages/Writing'
+import B2Writing from './pages/b2/B2Writing'
 import Sprechen from './pages/Sprechen'
 import Verben from './pages/Verben'
 import Werden from './pages/Werden'
@@ -41,6 +42,12 @@ import B2Genitiv from './pages/b2/B2Genitiv'
 function GrammarHome() {
   const { level } = useLevel()
   return level === 'B2' ? <B2Grammar /> : <Grammar />
+}
+
+// /writing: B2 = job email + forum post, B1 = Schreiben Teil 1
+function WritingHome() {
+  const { level } = useLevel()
+  return level === 'B2' ? <B2Writing /> : <Writing />
 }
 
 // B2 grammar pages switch the app to B2 when opened from a link
@@ -90,7 +97,7 @@ function AppRoutes() {
                 <Route path="/grammar/werden/practice" element={<Werden />} />
                 <Route path="/grammar/vergangenheit/practice" element={<Vergangenheit />} />
                 <Route path="/grammar/konjunktiv/practice" element={<KonjunktivII />} />
-                <Route path="/writing" element={<Writing />} />
+                <Route path="/writing" element={<WritingHome />} />
                 <Route path="/sprechen" element={<Sprechen />} />
 
                 {/* Old URLs (bookmarks, installed PWA) */}

@@ -5,6 +5,7 @@ import { useReviewStats } from './useReviewStats'
 import { useGrammarToday } from './useGrammarToday'
 import { THEMES, groupTopics } from './grammarThemes'
 import { B2_TOPICS } from './b2Grammar'
+import { B2_WRITING_SESSION, b2WritingModeForDay } from './b2Writing'
 import { useVerbPrepStats, VERB_PREP_SESSION, MAX_SESSION } from './useVerbPrepStats'
 
 // Today's checklist on Home, and "Up next" after finishing a task.
@@ -48,6 +49,13 @@ export function useTodayPlan() {
       },
       grammar.id !== 'verben' && {
         key: 'verben', title: 'Unregelmäßige Verben', detail: '20 forms', to: verbs.to, done: sessionDone(verbs.sessionKey),
+      },
+      {
+        key: 'writing',
+        title: 'Writing',
+        detail: b2WritingModeForDay(day) === 'email' ? 'Berufliche E-Mail' : 'Forumsbeitrag',
+        to: '/writing',
+        done: sessionDone(B2_WRITING_SESSION),
       },
     ].filter(Boolean)
   } else {
