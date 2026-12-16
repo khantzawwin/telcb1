@@ -16785,3 +16785,548 @@ Masculine nationality nouns ending in **-e** take **-n** in every case except No
 > *(She fell in love with the Swede. I spoke to a Frenchman.)*
 
 ---
+
+## Klasse K51 — Zukunft, Feedback & Forumsbeitrag (The Future, Giving Feedback & Forum Posts)
+
+### Vocabulary
+
+---
+
+#### Nouns
+
+**der Weltraum** (no pl.) — *(outer) space*
+- *in den Weltraum reisen / fliegen* · *den Weltraum erkunden*
+- *das Raumschiff* (pl. die Raumschiffe) = spaceship · *der Astronaut* (n-Dekl.) — (female: die Astronautin, pl. -innen)
+
+> Werden in der Zukunft mehr Astronauten den Weltraum erkunden?
+> *(Will more astronauts explore space in the future?)*
+
+---
+
+**das Erdöl** (no pl.) — *crude oil / petroleum*
+- *die Erdölreserven* (Pl.) = oil reserves · *der Verbrennungsmotor* (pl. -motoren) = combustion engine
+- *Die Reserven sind aufgebraucht.* = The reserves are used up.
+
+> Wie lange werden wir noch Autos mit Verbrennungsmotor fahren können?
+> *(How much longer will we be able to drive cars with combustion engines?)*
+
+---
+
+**die globale Erwärmung** (no pl.) — *global warming*
+- *die Erwärmung* = warming · *wegen der globalen Erwärmung* (Genitiv!)
+- Related: *der Klimawandel* = climate change · *die Hitzewelle* (pl. -n) = heatwave
+
+> Wegen der globalen Erwärmung schmilzt das Eis an den Polen.
+> *(Because of global warming, the ice at the poles is melting.)*
+
+---
+
+**der Klimawandel** (no pl.) — *climate change*
+- *den Klimawandel stoppen / bremsen* · *die Folgen des Klimawandels*
+
+> Der Klimawandel ist auch für die Landwirtschaft ein großes Problem.
+> *(Climate change is also a big problem for agriculture.)*
+
+---
+
+**der Meeresspiegel** (pl. die Meeresspiegel) — *sea level*
+- *Der Meeresspiegel steigt (an).* · *der Wasserspiegel* = water level
+
+> Wird der Meeresspiegel in der Zukunft weiter ansteigen?
+> *(Will the sea level keep rising in the future?)*
+
+---
+
+**die Überschwemmung** (pl. die Überschwemmungen) — *flood*
+- = *das Hochwasser* · Verb: *überschwemmen* = to flood
+
+> Im Frühling gab es in vielen Dörfern Überschwemmungen.
+> *(In spring there were floods in many villages.)*
+
+---
+
+**die Nahrung** (no pl.) — *food / nourishment*
+- More formal than *das Essen* · *das Nahrungsmittel* = foodstuff · *das Getreide* = grain
+- *Es wird genug Nahrung für alle geben.*
+
+> Wird es in der Zukunft genug Nahrung für alle Menschen geben?
+> *(Will there be enough food for everyone in the future?)*
+
+---
+
+**die Weltbevölkerung** (no pl.) — *world population*
+- *Die Weltbevölkerung wächst / steigt.* · *die Bevölkerung* = population
+
+> Die Weltbevölkerung wird bis 2050 wahrscheinlich weiter steigen.
+> *(The world population will probably keep growing until 2050.)*
+
+---
+
+**die Lebenserwartung** (no pl.) — *life expectancy*
+- *Die Lebenserwartung steigt.* · *die Lebenserwartung erhöhen*
+
+> Wird regelmäßiges Joggen helfen, die Lebenserwartung zu erhöhen?
+> *(Will regular jogging help to increase life expectancy?)*
+
+---
+
+**der Außerirdische** (pl. die Außerirdischen) — *alien / extraterrestrial* — (female: die Außerirdische)
+- Adjective noun: *ein Außerirdischer, die Außerirdischen* · *außerirdisches Leben*
+- *Kontakt zu Außerirdischen aufnehmen* = to make contact with aliens
+
+> Werden wir eines Tages Außerirdische gefunden haben?
+> *(Will we have found aliens one day?)*
+
+---
+
+**das Gewerbe** (pl. die Gewerbe) — *(small) business / trade*
+- *ein Gewerbe anmelden / eröffnen* = to register / open a business · *der Gewerbeschein*
+
+> Bis 2030 werde ich ein eigenes Gewerbe eröffnet haben.
+> *(By 2030 I will have opened my own business.)*
+
+---
+
+**der Vorsatz** (pl. die Vorsätze) — *resolution / intention*
+- *gute Vorsätze fürs neue Jahr* = New Year's resolutions
+
+> Mein Vorsatz für das nächste Jahr: Ich werde jeden Tag Deutsch sprechen.
+> *(My resolution for next year: I'll speak German every day.)*
+
+---
+
+**die Erreichbarkeit** (no pl.) — *availability (being reachable)*
+- *erreichbar sein* = to be reachable · *ständige Erreichbarkeit* = always being on call
+
+> Es wäre gut, wenn wir feste Regeln für die Erreichbarkeit außerhalb der Arbeitszeit hätten.
+> *(It would be good if we had fixed rules for availability outside working hours.)*
+
+---
+
+**der Neid** (no pl.) — *envy / jealousy*
+- *neidisch auf + Akk.* = jealous of · *beneiden um* = to envy
+
+> Gehaltsunterschiede führen oft zu Neid im Team.
+> *(Pay differences often lead to envy in the team.)*
+
+---
+
+**das Mobbing** (no pl.) — *bullying (at work / school)*
+- *jemanden mobben* = to bully someone · *Mobbing am Arbeitsplatz*
+
+> Bei Mobbing sollte man sich an den Betriebsrat wenden.
+> *(In cases of bullying, you should contact the works council.)*
+
+---
+
+**die Rivalität** (pl. die Rivalitäten) — *rivalry*
+- *der Rivale* (n-Dekl.) — (female: die Rivalin, pl. -innen)
+
+> Zwischen den beiden Abteilungen gibt es eine starke Rivalität.
+> *(There's a strong rivalry between the two departments.)*
+
+---
+
+**die Botschaft** (pl. die Botschaften) — *message*
+- ② embassy (*die deutsche Botschaft*)
+
+> Die Botschaft des Chefs war klar: Wir müssen Kosten sparen.
+> *(The boss's message was clear: we have to cut costs.)*
+
+---
+
+**der Mitgliedsbeitrag** (pl. die Mitgliedsbeiträge) — *membership fee*
+- *die Mitgliedschaft* (pl. -en) = membership · *der Versicherungsbeitrag* = insurance premium
+- *der Beitrag* = ① contribution/fee ② (forum) post
+
+> Bevor man Mitglied in einem Verein wird, muss man den Mitgliedsbeitrag zahlen.
+> *(Before you become a member of a club, you have to pay the membership fee.)*
+
+---
+
+#### Verbs
+
+**erkunden** — *to explore*
+- Perfekt: **hat erkundet** · *eine Stadt / den Weltraum erkunden*
+
+> Am Wochenende haben wir die Altstadt erkundet.
+> *(At the weekend we explored the old town.)*
+
+---
+
+**aufbrauchen** — *to use up*
+- Perfekt: **hat aufgebraucht** (braucht auf) · Passiv: *aufgebraucht sein*
+
+> Werden unsere Erdölreserven bald aufgebraucht sein?
+> *(Will our oil reserves soon be used up?)*
+
+---
+
+**schmelzen** — *to melt*
+- Perfekt: **ist geschmolzen** (schmilzt, schmolz) · *die Eisschmelze*
+
+> Das Eis an den Polen schmilzt wegen der globalen Erwärmung.
+> *(The ice at the poles is melting because of global warming.)*
+
+---
+
+**ansteigen** — *to rise / to increase*
+- Perfekt: **ist angestiegen** (steigt an, stieg an) · *um 5 % ansteigen*
+- Opposite: *zurückgehen* (ist zurückgegangen) = to go down (numbers, prices, consumption)
+
+> Werden die Temperaturen wegen der globalen Erwärmung noch mehr ansteigen?
+> *(Will temperatures rise even more because of global warming?)*
+
+---
+
+**zurückgehen** — *to decrease / to go down*
+- Perfekt: **ist zurückgegangen** (geht zurück, ging zurück) · for numbers, prices, consumption
+- *der Rückgang* = decline (→ *der Auftragsrückgang*)
+
+> Der Stromverbrauch ist im letzten Jahr um 10 % zurückgegangen.
+> *(Electricity consumption went down by 10% last year.)*
+
+---
+
+**aussterben** — *to die out / become extinct*
+- Perfekt: **ist ausgestorben** (stirbt aus, starb aus)
+
+> Werden die Eisbären aussterben?
+> *(Will polar bears die out?)*
+
+---
+
+**sich ernähren** — *to eat / to feed oneself*
+- Perfekt: **hat sich ernährt** · *sich gesund ernähren* = to eat healthily
+- ② *jemanden ernähren* = to provide for / feed someone · *die Ernährung* = diet, nutrition
+
+> Der Familienvater ernährt eine fünfköpfige Familie. Ich ernähre mich gesund.
+> *(The father provides for a family of five. I eat healthily.)*
+
+---
+
+**heilen** — *to cure / to heal*
+- Perfekt: **hat geheilt** (cure) / **ist geheilt** (a wound heals) · *die Heilung*
+
+> Werden die neuen Medikamente Krankheiten heilen können?
+> *(Will the new medicines be able to cure diseases?)*
+
+---
+
+**verschreiben** — *to prescribe*
+- Perfekt: **hat verschrieben** (verschreibt, verschrieb) · *ein Medikament verschreiben*
+- ② *sich verschreiben* = to make a spelling mistake
+
+> Wird in der Zukunft Sport anstelle von Medikamenten verschrieben werden?
+> *(Will sport be prescribed instead of medicine in the future?)*
+
+---
+
+**umsteigen auf + Akk.** — *to switch to*
+- Perfekt: **ist umgestiegen** (steigt um) · ① change trains · ② switch to something new
+
+> Wird Deutschland vollständig auf Solarenergie umsteigen können?
+> *(Will Germany be able to switch completely to solar energy?)*
+
+---
+
+**ersetzen** — *to replace / to compensate*
+- Perfekt: **hat ersetzt** · *etwas durch + Akk. ersetzen* · *den Schaden ersetzen* = to pay for the damage
+
+> Wird die KI unsere Arbeit ersetzen?
+> *(Will AI replace our work?)*
+
+---
+
+**sich durchsetzen** — *to catch on / to win through / to assert oneself*
+- Perfekt: **hat sich durchgesetzt** (setzt sich durch)
+
+> Im Jahr 2111 werden sich alternative Energien durchgesetzt haben.
+> *(By 2111 alternative energies will have caught on.)*
+
+---
+
+**abnehmen** — *to decrease*
+- Perfekt: **hat abgenommen** (nimmt ab) · ② to lose weight · ③ *das Telefon abnehmen* = to answer the phone
+
+> Im Jahr 2111 wird die Anzahl der Überschwemmungen abgenommen haben.
+> *(By 2111 the number of floods will have decreased.)*
+
+---
+
+**auffallen + Dat.** — *to notice / to strike someone*
+- Perfekt: **ist aufgefallen** (fällt auf) · ⚠️ the thing noticed is the subject: *Mir ist aufgefallen, dass …*
+
+> Leider ist mir aufgefallen, dass Sie oft unpünktlich sind.
+> *(Unfortunately I've noticed that you're often late.)*
+
+---
+
+**hinweisen auf + Akk.** — *to point out*
+- Perfekt: **hat hingewiesen** (weist hin, wies hin) · *jemanden darauf hinweisen, dass …* · *der Hinweis*
+
+> Ich möchte Sie darauf hinweisen, dass private Gespräche in die Pause gehören.
+> *(I'd like to point out that private conversations belong in the break.)*
+
+---
+
+**nachdenken über + Akk.** — *to think about / to reflect on*
+- Perfekt: **hat nachgedacht** (denkt nach) · *darüber nachdenken*
+- ⚠️ *denken an + Akk.* = to think of / remember (*Ich denke oft an meine Mutter.*)
+
+> Ich habe über deinen Vorschlag nachgedacht und bin zu dem Entschluss gekommen, die Reise zu verschieben.
+> *(I've thought about your suggestion and have decided to postpone the trip.)*
+
+---
+
+**äußern** — *to express (an opinion)*
+- Perfekt: **hat geäußert** · *seine Meinung / Kritik äußern* · *sich zu + Dat. äußern* = to comment on
+
+> Zu diesem Thema möchte ich meine Meinung äußern.
+> *(I'd like to give my opinion on this topic.)*
+
+---
+
+**gliedern** — *to structure / to organise (a text)*
+- Perfekt: **hat gegliedert** · *die Gliederung* = structure, outline
+- *Einleitung – Hauptteil – Schluss*
+
+> Gliedern Sie Ihren Text in sinnvolle Abschnitte.
+> *(Structure your text in sensible paragraphs.)*
+
+---
+
+**besorgen** — *to get / to obtain*
+- Perfekt: **hat besorgt** · *jemandem etwas besorgen*
+- ⚠️ *besorgt sein* = to be worried
+
+> Die Firma sollte nur den Managern ein Handy besorgen.
+> *(The company should only get phones for the managers.)*
+
+---
+
+**beinhalten** — *to contain / to include*
+- Perfekt: **hat beinhaltet** · = enthalten · formal
+
+> Der Versicherungsvertrag beinhaltet auch eine Zahnzusatzversicherung.
+> *(The insurance contract also includes supplementary dental insurance.)*
+
+---
+
+**hinnehmen** — *to accept / to put up with*
+- Perfekt: **hat hingenommen** (nimmt hin) · = akzeptieren (something negative)
+- ⚠️ *annehmen, dass …* = to assume that …
+
+> Ich möchte nicht mehr hinnehmen, dass der Mitgliedsbeitrag jedes Jahr um 5 % ansteigt.
+> *(I don't want to accept any longer that the membership fee goes up by 5% every year.)*
+
+---
+
+#### Adjectives & Adverbs
+
+**bargeldlos** — *cashless*
+- *das Bargeld* = cash · *bargeldlos bezahlen*
+
+> Werden wir in der Zukunft nur noch bargeldlos bezahlen müssen?
+> *(Will we only be able to pay cashless in the future?)*
+
+---
+
+**wohlwollend** — *benevolent / kind (with good intentions)*
+- = mit guter Absicht · *wohlwollende Kritik*
+
+> Gutes Feedback ist ehrlich, aber wohlwollend.
+> *(Good feedback is honest but kind.)*
+
+---
+
+**konstruktiv** — *constructive*
+- Opposite: *destruktiv* = *zerstörerisch* = destructive · *konstruktive Kritik*
+
+> Danke für die konstruktive Rückmeldung!
+> *(Thanks for the constructive feedback!)*
+
+---
+
+**zerstörerisch** — *destructive*
+- = destruktiv · *zerstören* = to destroy
+
+> Verletzende Kritik ist zerstörerisch für das Teamklima.
+> *(Hurtful criticism is destructive for the team atmosphere.)*
+
+---
+
+**lösungsorientiert** — *solution-oriented*
+- Feedback should be *lösungsorientiert, sachlich, konkret*
+
+> Statt nur Probleme zu nennen, sollten wir lösungsorientiert arbeiten.
+> *(Instead of only naming problems, we should work in a solution-oriented way.)*
+
+---
+
+**sachlich** — *objective / factual / matter-of-fact*
+- Opposite: *persönlich, emotional* · *sachlich bleiben* = to stay objective
+
+> Auch im Streit sollte man sachlich bleiben.
+> *(Even in an argument you should stay objective.)*
+
+---
+
+**verletzend** — *hurtful*
+- *verletzen* = to hurt / injure · *die Verletzung* = injury
+
+> „Du bist unprofessionell“ ist verletzend und hilft niemandem.
+> *("You're unprofessional" is hurtful and helps nobody.)*
+
+---
+
+**respektvoll** — *respectful*
+- *der Respekt* · *respektlos* = disrespectful
+
+> Wir sollten respektvoll miteinander umgehen.
+> *(We should treat each other respectfully.)*
+
+---
+
+**hektisch** — *hectic*
+- *die Hektik* = rush, hustle (→ *vor der Hektik flüchten*)
+
+> Vor Weihnachten ist es im Geschäft immer sehr hektisch.
+> *(Before Christmas the shop is always very hectic.)*
+
+---
+
+**neidisch auf + Akk.** — *jealous / envious of*
+- *der Neid* · *beneiden um*
+
+> Er ist neidisch auf seinen Kollegen, weil der befördert wurde.
+> *(He's jealous of his colleague because he was promoted.)*
+
+---
+
+**rau** — *rough / harsh*
+- *ein rauer Ton* = a harsh tone · *raues Klima*
+
+> In unserem Team herrscht leider ein rauer Ton.
+> *(Unfortunately there's a harsh tone in our team.)*
+
+---
+
+**vergiftet** — *poisoned / toxic*
+- *ein vergiftetes Arbeitsklima* = a toxic work atmosphere · *vergiften* = to poison
+
+> Durch Mobbing und Neid war das Arbeitsklima völlig vergiftet.
+> *(Because of bullying and envy, the work atmosphere was completely toxic.)*
+
+---
+
+#### Phrases
+
+**auf Augenhöhe** — *as equals / on an equal footing*
+- *ein Gespräch auf Augenhöhe* · Opposite: *von oben herab* = condescending(ly)
+
+> Eine gute Chefin spricht mit ihren Mitarbeitern auf Augenhöhe, nicht von oben herab.
+> *(A good boss talks to her staff as equals, not condescendingly.)*
+
+---
+
+**etwas unter Kontrolle haben** — *to have something under control*
+- *außer Kontrolle geraten* = to get out of control
+
+> Werden wir in der Zukunft unser Leben unter Kontrolle haben?
+> *(Will we have our lives under control in the future?)*
+
+---
+
+**eine Grenze ziehen** — *to draw a line*
+- *eine klare Grenze zwischen Privat- und Berufsleben ziehen*
+
+> Mit einem Firmenhandy kann man kaum eine Grenze zwischen Arbeit und Freizeit ziehen.
+> *(With a company phone, you can hardly draw a line between work and free time.)*
+
+---
+
+**zu dem Entschluss kommen** — *to come to the decision*
+- *der Entschluss* = decision · *sich entschließen, etwas zu tun*
+
+> Nach langem Nachdenken bin ich zu dem Entschluss gekommen, die Stelle anzunehmen.
+> *(After thinking for a long time, I decided to accept the job.)*
+
+---
+
+### Grammar
+
+#### Futur I & Futur II
+
+- **Futur I** = *werden* + Infinitiv → predictions, promises, plans, guesses about now.
+- **Futur II** = *werden* + Partizip II + *haben/sein* → finished by a point in the future (or a guess about the past).
+- With a modal verb: *werden … Infinitiv + Modalverb* → *Werden die Medikamente Krankheiten **heilen können**?*
+- Passiv: *werden … Partizip II + werden* → *Werden mehr E-Autos **gebaut werden**?* (⚠️ *Werden mehr E-Autos gebaut?* = Präsens Passiv)
+
+| Futur I | Futur II |
+|---|---|
+| Ich werde bis Ende Juli mein Studium abschließen. | Ich werde bis Ende Juli mein Studium abgeschlossen haben. |
+| Werden die Thunfische bald aussterben? | Werden die Thunfische bald ausgestorben sein? |
+
+> Im Jahr 2111 **werden** sich alternative Energien **durchgesetzt haben**. Im März **werde** ich die B2-Prüfung **bestanden haben**.
+> *(By 2111 alternative energies will have caught on. By March I will have passed the B2 exam.)*
+
+> ⚠️ Class corrections: *werde alternative Energien sich* → **werden sich alternative Energien** · *Werden … Temperatur ansteigen* → **die Temperaturen** · *Wird die Nahrung genug sein?* → **Wird es genug Nahrung geben?** · *Versprächen* → **Versprechen**
+
+---
+
+#### TeKaMoLo — Satzstellung im Mittelfeld
+
+When a sentence has several adverbials, the usual order is **Te**mporal (wann?) – **Ka**usal (warum?) – **Mo**dal (wie?) – **Lo**kal (wo/wohin?).
+
+| Te | Ka | Mo | Lo |
+|---|---|---|---|
+| heute Morgen | wegen einer Verletzung | mit dem Taxi | ins Krankenhaus |
+
+> Thomas ist **heute Morgen wegen einer Verletzung mit dem Taxi ins Krankenhaus** gefahren.
+> *(Thomas went to hospital by taxi this morning because of an injury.)*
+
+> Wir haben unseren Lieferanten **letzte Woche durch Recherche im Internet** gefunden. · Sie müssen **um 10 Uhr mit allen Unterlagen zum Chef** gehen.
+> *(We found our supplier last week by searching online. · You have to go to the boss at 10 with all the documents.)*
+
+---
+
+#### Forumsbeitrag schreiben — Aufbau & die 3 Bs
+
+**Aufbau:** Anrede → Einleitung (Thema nennen) → Hauptteil (Meinung, Argumente) → Schluss (Fazit / Frage an die anderen) → Gruß
+
+**Die 3 Bs** for every argument:
+- **Behauptung** — the statement / opinion: *Ich finde die Idee problematisch.*
+- **Begründung** — the reason: *…, weil wir auch Zeit für unser Privatleben brauchen.*
+- **Beispiel** — an example: *Wenn mich z. B. der Chef am Sonntag anruft, kann ich mich nicht erholen.*
+
+**Model (Firmenhandy für alle), corrected class version:**
+
+> Hallo zusammen, ich habe den ganzen Morgen über die letzte E-Mail unserer neuen Chefin nachgedacht. Wie uns mitgeteilt wurde, sollen alle ein Firmenhandy bekommen und auch abends und am Wochenende erreichbar sein. Dazu möchte ich meine Meinung äußern.
+> *(Hello everyone, I spent all morning thinking about our new boss's last email. As we were told, everyone is to get a company phone and be reachable in the evenings and at weekends too. I'd like to give my opinion on this.)*
+
+> Einerseits ist es gut, dass wir schnell mit Kollegen, der Chefin oder Kunden kommunizieren können. Wenn es zum Beispiel um wichtige Entscheidungen geht, wissen alle rechtzeitig Bescheid. Andererseits können wir so keine klare Grenze zwischen Privat- und Berufsleben ziehen. Wir brauchen auch Zeit für unser Privatleben, und die ist gesetzlich garantiert.
+> *(On the one hand, it's good that we can communicate quickly with colleagues, the boss or customers. When important decisions are made, for example, everyone knows in time. On the other hand, we can't draw a clear line between private and working life. We also need time for our private lives, and that's guaranteed by law.)*
+
+> Meiner Meinung nach sollte die Firma nur bestimmten Mitarbeitern ein Handy besorgen, z. B. den Managern, weil sie in kritischen Momenten erreichbar sein müssen. Wie seht ihr das? Eure Meinung interessiert mich. Viele Grüße an alle, euer Wim
+> *(In my opinion, the company should only get phones for certain employees, e.g. the managers, because they need to be reachable at critical moments. What do you think? I'm interested in your opinion. Best wishes to all, Wim)*
+
+> ⚠️ Corrections: *kontaktieret* → **kontaktiert** · *von Gesetz garantiert* → **vom Gesetz / gesetzlich garantiert** · *wie es uns mitgeteilt wurde* → **wie uns mitgeteilt wurde** · *nicht eine klare Grenze* → **keine klare Grenze**
+
+---
+
+#### Feedback geben — konstruktiv statt verletzend
+
+Good feedback is **sachlich, konkret, lösungsorientiert, respektvoll, wohlwollend** and given **auf Augenhöhe**. Bad feedback is **persönlich, allgemein, verletzend, zerstörerisch, von oben herab**.
+
+| ✗ verletzend / allgemein | ✓ konstruktiv |
+|---|---|
+| Sie sind sehr unpünktlich. | Leider ist mir aufgefallen, dass Sie oft zu spät kommen. Könnten Sie vielleicht eine frühere S-Bahn nehmen? |
+| Ich finde deine Art sehr unprofessionell. | Das läuft schon ganz gut, allerdings gibt es ein paar Dinge, die man verbessern könnte. Wie könntest du das professioneller machen? |
+| Immer führen Sie Privatgespräche! | Ich möchte Sie darauf hinweisen, dass private Gespräche in die Pause gehören. |
+| Jetzt hast du das schon wieder vergessen! | Wir könnten die Details aufschreiben, damit du sie nicht vergisst. |
+
+> *Tip:* Ich-Botschaft instead of Du-Vorwurf: *Für mich ist es schwer, so zu arbeiten, wenn …*
+> *(Tip: an I-statement instead of a you-accusation: It's hard for me to work like this when …)*
+
+---

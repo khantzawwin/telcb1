@@ -801,11 +801,11 @@ const EMAIL_PHRASES = [
 ]
 
 const FORUM_PHRASES = [
-  { label: 'Einleitung', items: ['Liebe Kolleginnen und Kollegen,', 'zum Vorschlag „…“ möchte ich gern meine Meinung sagen.', 'In letzter Zeit wird bei uns viel über … diskutiert.'] },
-  { label: 'Meinung', items: ['Meiner Meinung nach …', 'Ich bin der Ansicht / Überzeugung, dass …', 'Ich halte den Vorschlag für sinnvoll / problematisch, weil …', 'Ich bin (nicht) dafür, dass …', 'Zwar …, aber …'] },
-  { label: 'Vor- & Nachteile', items: ['Einerseits …, andererseits …', 'Ein großer Vorteil ist, dass …', 'Dagegen spricht, dass …', 'Man darf aber nicht vergessen, dass …'] },
+  { label: 'Einleitung', items: ['Hallo zusammen, / Liebe Kolleginnen und Kollegen,', 'Ich habe lange über die letzte E-Mail unserer Chefin nachgedacht.', 'Wie uns mitgeteilt wurde, sollen wir …', 'Dazu möchte ich meine Meinung äußern.'] },
+  { label: 'Meinung', items: ['Meiner Meinung nach …', 'Ich bin der Ansicht / Überzeugung, dass …', 'Ich halte den Vorschlag für sinnvoll / problematisch, weil …', 'Ich bin (nicht) dafür, dass …', 'Zwar …, aber …', 'Die 3 Bs: Behauptung → Begründung → Beispiel'] },
+  { label: 'Vor- & Nachteile', items: ['Einerseits …, andererseits …', 'Ein großer Vorteil ist, dass …', 'Dagegen spricht, dass …', 'Man darf aber nicht vergessen, dass …', 'So kann man keine klare Grenze zwischen Privat- und Berufsleben ziehen.'] },
   { label: 'Beispiele & Erfahrungen', items: ['Zum Beispiel / Beispielsweise …', 'Ich habe selbst die Erfahrung gemacht, dass …', 'In meinem Heimatland ist es üblich, dass …', 'Das sieht man zum Beispiel daran, dass …'] },
-  { label: 'Fazit', items: ['Zusammenfassend kann man sagen, dass …', 'Alles in allem bin ich der Meinung, dass …', 'Deshalb würde ich vorschlagen, …', 'Wie seht ihr das, liebe Kolleginnen und Kollegen?'] },
+  { label: 'Fazit', items: ['Zusammenfassend kann man sagen, dass …', 'Alles in allem bin ich der Meinung, dass …', 'Deshalb würde ich vorschlagen, …', 'Es wäre gut, wenn wir feste Regeln für … hätten.', 'Wie seht ihr das? Eure Meinung interessiert mich.', 'Viele Grüße an alle'] },
 ]
 
 function Redemittel({ groups }) {

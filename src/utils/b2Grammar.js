@@ -93,6 +93,12 @@ export const B2_TOPICS = [
     sessionKey: 'b2_genitiv',
   },
   {
+    id: 'futur',
+    title: 'Futur I & Futur II',
+    subtitle: 'werden + Infinitiv · mit Modalverb · Passiv · bis 2030 … gefunden haben',
+    sessionKey: 'b2_futur',
+  },
+  {
     id: 'verben',
     title: 'Unregelmäßige Verben',
     subtitle: 'Nach Vokalwechsel gruppiert (ei – ie – ie …)',

@@ -4,6 +4,7 @@ import { doc, getDoc, setDoc } from 'firebase/firestore'
 import { db } from '../firebase'
 import { useAuth } from '../contexts/AuthContext'
 import { useNotes } from '../contexts/NotesContext'
+import { useLevel } from '../contexts/LevelContext'
 import { findExercises } from '../utils/grammarExercises'
 import { topicHome } from '../utils/grammarThemes'
 import UpNext from '../components/UpNext'
@@ -12,7 +13,8 @@ import { getTodayKey } from '../utils/srs'
 
 export default function GrammarTopic() {
   const { topicId } = useParams()
-  const { grammarTopics, loading } = useNotes()
+  const { grammarTopics, b2NotesGrammar, loading } = useNotes()
+  const { level } = useLevel()
 
   if (loading) {
     return (
@@ -22,7 +24,11 @@ export default function GrammarTopic() {
     )
   }
 
-  const topic = grammarTopics.find(t => t.id === topicId)
+  // Class notes from B2 lessons live on the B2 Grammatik page
+  const b2Topic = b2NotesGrammar.find(t => t.id === topicId)
+  const b1Topic = grammarTopics.find(t => t.id === topicId)
+  const isB2 = b2Topic && (level === 'B2' || !b1Topic)
+  const topic = isB2 ? b2Topic : b1Topic
   if (!topic) {
     return (
       <div className="max-w-4xl mx-auto px-6 sm:px-10 py-8 sm:py-12">
@@ -33,7 +39,9 @@ export default function GrammarTopic() {
   }
 
   // Back goes to the topic's theme (or Writing/Speaking); Next stays within it
-  const home = topicHome(grammarTopics, topicId)
+  const home = isB2
+    ? { to: '/grammar#unterricht', label: 'B2 Grammatik', items: b2NotesGrammar }
+    : topicHome(grammarTopics, topicId)
 
   // key: reset answers when moving to the next topic
   return (

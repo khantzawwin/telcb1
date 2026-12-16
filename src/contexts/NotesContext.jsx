@@ -5,7 +5,8 @@ import { useLevel } from './LevelContext'
 const NotesContext = createContext(null)
 
 // `lessons` and `cards` only contain the current level (B1 or B2).
-// Notes grammar topics are B1 material; B2 grammar has its own pages.
+// grammarTopics = B1 notes grammar (themed pages). B2 grammar has its own pages,
+// plus b2NotesGrammar: the "### Grammar" notes from B2 classes (K17+).
 export function NotesProvider({ children }) {
   const { level } = useLevel()
   const [allLessons, setAllLessons] = useState([])
@@ -35,6 +36,7 @@ export function NotesProvider({ children }) {
       lessons,
       cards: buildCardList(lessons).map(c => ({ ...c, added: addedDates[c.id] || '' })),
       grammarTopics: buildGrammarList(allLessons.filter(l => l.level === 'B1')),
+      b2NotesGrammar: buildGrammarList(allLessons.filter(l => l.level === 'B2')),
       loading,
       error,
     }

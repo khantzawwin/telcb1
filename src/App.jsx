@@ -37,6 +37,7 @@ import B2Vorsilben from './pages/b2/B2Vorsilben'
 import B2PraepVerben from './pages/b2/B2PraepVerben'
 import B2NomenVerb from './pages/b2/B2NomenVerb'
 import B2Genitiv from './pages/b2/B2Genitiv'
+import B2Futur from './pages/b2/B2Futur'
 
 // /grammar shows the current level's grammar
 function GrammarHome() {
@@ -89,6 +90,7 @@ function AppRoutes() {
                 <Route path="/grammar/b2/vorsilben" element={<B2Page><B2Vorsilben /></B2Page>} />
                 <Route path="/grammar/b2/praepverben" element={<B2Page><B2PraepVerben /></B2Page>} />
                 <Route path="/grammar/b2/genitiv" element={<B2Page><B2Genitiv /></B2Page>} />
+                <Route path="/grammar/b2/futur" element={<B2Page><B2Futur /></B2Page>} />
                 <Route path="/grammar/b2/*" element={<Navigate to="/grammar" replace />} />
                 <Route path="/grammar/topic/:topicId" element={<GrammarTopic />} />
                 <Route path="/grammar/:themeId" element={<Grammar />} />
